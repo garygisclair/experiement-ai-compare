@@ -1,0 +1,97 @@
+.container {
+  
+}
+
+.title {
+  font-size: 11px;
+  color: var(--color-gray-700);
+  margin-bottom: 16px;
+  margin-top: 0;
+  font-family: var(--font-roboto);
+}
+
+:global(.dark) .title {
+  color: var(--color-gray-300);
+}
+
+.monthBadge {
+  font-size: 11px;
+  color: var(--color-primary);
+  margin-left: 8px;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  font-size: 11px;
+  font-family: var(--font-roboto);
+  border-collapse: collapse;
+}
+
+.thead {
+  background: var(--table-header-bg);
+}
+
+.thead tr {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.thead th {
+  padding: 6px 16px;
+  color: var(--color-gray-600);
+  font-weight: 500;
+}
+
+:global(.dark) .thead th {
+  color: var(--color-gray-300);
+}
+
+.thLeft { text-align: left; }
+.thRight { text-align: right; }
+
+.row {
+  border-bottom: 1px solid var(--color-gray-100);
+}
+
+.row:hover {
+  background: var(--table-hover);
+}
+
+:global(.dark) .row {
+  border-bottom-color: var(--color-gray-700);
+}
+
+.rowEven {
+  background: var(--table-row-even);
+}
+
+.rowOdd {
+  background: var(--table-row-odd);
+}
+
+.cellName {
+  padding: 8px 16px;
+  color: var(--text-heading);
+}
+
+.cellValue {
+  padding: 8px 16px;
+  text-align: right;
+  color: var(--text-heading);
+}
+
+.cellBar {
+  padding: 8px 16px;
+}
+
+.bar {
+  height: 8px;
+  background: var(--color-blue-500);
+}
+
+:global(.dark) .bar {
+  background: var(--color-blue-600);
+}

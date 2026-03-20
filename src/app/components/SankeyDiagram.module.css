@@ -1,0 +1,43 @@
+.container { }
+
+.title {
+  font-size: 11px;
+  color: var(--color-gray-700);
+  margin-bottom: 4px;
+  margin-top: 0;
+  font-family: var(--font-roboto);
+}
+:global(.dark) .title { color: var(--color-gray-300); }
+
+.subtitle {
+  margin-bottom: 12px;
+  margin-top: 0;
+  font-size: 11px;
+  color: var(--color-gray-400);
+  font-family: var(--font-roboto);
+}
+
+.svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+.band {
+  cursor: pointer;
+  transition: fill-opacity 0.15s ease;
+}
+
+.label {
+  font-size: 7px;
+  font-family: var(--font-roboto), sans-serif;
+  fill: var(--color-gray-700);
+}
+:global(.dark) .label { fill: var(--color-gray-300); }
+
+.labelValue {
+  fill: var(--color-gray-400);
+  font-size: 6px;
+}
+:global(.dark) .labelValue { fill: var(--color-gray-500); }

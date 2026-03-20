@@ -1,0 +1,501 @@
+date,tool_name,company,category,industry,user_role,monthly_active_users,daily_active_users,sessions_per_user_week,avg_session_minutes,enterprise_adoption_pct,growth_rate_pct,estimated_monthly_revenue_usd
+2024-01-26,Gemini,Google,Conversational AI,Healthcare,Analyst,61755036,18837165,5.9,16.94,36.75,8.5,13014077
+2024-08-16,Midjourney,Midjourney,Image Generation,Marketing,Researcher,96090292,41350968,5.54,5.41,68.19,34.14,11945819
+2025-11-23,Gemini,Google,Conversational AI,Healthcare,Manager,111328085,28068024,2.12,15.5,33.99,6.63,43508622
+2025-08-27,Gemini,Google,Conversational AI,Education,Developer,199438926,77147163,5.93,8.99,40.85,25.73,13214353
+2024-04-05,ChatGPT,OpenAI,Conversational AI,Marketing,Designer,198466162,90121948,4.25,5.27,66.53,24.72,36695555
+2025-09-08,Perplexity,Perplexity,AI Search,Technology,Manager,73574553,20549492,5.42,13.8,17.32,22.33,4564269
+2025-10-27,Midjourney,Midjourney,Image Generation,Healthcare,Manager,152405005,55981129,2.91,20.11,35.51,12.28,37902380
+2024-08-13,Notion AI,Notion,Productivity AI,Education,Manager,139489564,75446472,5.88,23.79,63.69,25.93,51981620
+2024-01-07,DALL·E,OpenAI,Image Generation,Marketing,Researcher,116636935,49119684,4.6,24.22,60.67,31.16,27863659
+2024-12-14,Notion AI,Notion,Productivity AI,Finance,Designer,109157975,38972234,3.4,15.85,18.46,33.08,8306127
+2024-12-10,Midjourney,Midjourney,Image Generation,Technology,Developer,100540567,37045625,3.47,5.28,21.93,29.9,32832672
+2024-04-09,Notion AI,Notion,Productivity AI,Finance,Analyst,191659194,52172199,3.79,7.32,61.79,26.82,31779836
+2024-09-27,Character AI,Character AI,Conversational AI,Technology,Researcher,9545583,3448298,5.34,18.32,45.48,14.62,2352367
+2025-07-03,GitHub Copilot,Microsoft,Code Generation,Technology,Marketer,39045666,11162307,5.57,20.22,43.68,31.98,8700485
+2025-07-19,Gemini,Google,Conversational AI,Finance,Researcher,102636744,47541223,2.55,13.79,22.1,36.35,22208495
+2025-01-05,Character AI,Character AI,Conversational AI,Design,Designer,8331068,3353848,6.54,9.99,34.62,31.44,1083699
+2024-02-16,Gemini,Google,Conversational AI,Healthcare,Designer,67190751,28869153,5.47,22.61,47.46,15.35,5840421
+2024-03-22,DALL·E,OpenAI,Image Generation,Marketing,Developer,86752859,42604469,2.93,22.85,42.36,33.26,31546111
+2024-10-11,Notion AI,Notion,Productivity AI,Education,Researcher,28637222,14950019,3.36,17.95,10.03,17.34,4486692
+2024-06-15,Runway,Runway,Video Generation,Finance,Analyst,175320581,70693499,4.09,9.44,17.19,16.82,66625046
+2025-11-17,Midjourney,Midjourney,Image Generation,Finance,Researcher,50968757,16087231,4.79,13.08,13.89,13.89,6952475
+2025-09-15,Gemini,Google,Conversational AI,Healthcare,Designer,42814054,17090280,3.5,10.7,12.21,26.33,9673307
+2024-09-07,Perplexity,Perplexity,AI Search,Marketing,Marketer,146951830,49022239,6.54,9.79,18.69,22.13,58042689
+2024-10-03,Notion AI,Notion,Productivity AI,Healthcare,Researcher,134693942,60833261,5.81,9.75,53.69,17.87,36543414
+2024-08-12,Perplexity,Perplexity,AI Search,Healthcare,Analyst,41634821,15390200,6.08,20.97,19.04,22.79,12221255
+2024-08-22,ChatGPT,OpenAI,Conversational AI,Technology,Analyst,126946771,44150521,3.1,19.22,58.57,17.2,10620594
+2024-10-01,Notion AI,Notion,Productivity AI,Technology,Designer,17984808,8224116,3.93,23.73,18.25,16.94,1613520
+2024-11-18,Character AI,Character AI,Conversational AI,Marketing,Researcher,183017694,93925011,3.29,18.2,59.03,24.43,43078284
+2025-02-09,GitHub Copilot,Microsoft,Code Generation,Healthcare,Marketer,136437871,73625396,4.79,22.65,21.32,14.76,40266259
+2024-09-28,Claude,Anthropic,Conversational AI,Marketing,Designer,151720975,78763376,6.44,20.6,48.52,7.94,16168911
+2025-07-05,Perplexity,Perplexity,AI Search,Finance,Researcher,106164453,47847944,4.9,12.45,66.41,39.08,15858032
+2025-03-14,Character AI,Character AI,Conversational AI,Design,Marketer,23877237,9181448,6.97,8.52,11.08,22.29,2688289
+2024-08-12,Runway,Runway,Video Generation,Marketing,Manager,110797503,52435046,5.6,11.16,42.55,22.81,30216297
+2024-04-03,GitHub Copilot,Microsoft,Code Generation,Technology,Developer,6983509,2257048,6.87,12.86,63.52,27.09,2291875
+2025-10-04,Claude,Anthropic,Conversational AI,Marketing,Researcher,16326237,7241192,5.34,22.28,23.81,22.47,4084848
+2025-09-02,Notion AI,Notion,Productivity AI,Technology,Marketer,84688895,37571524,2.89,23.81,67.24,37.02,15206360
+2025-09-02,Notion AI,Notion,Productivity AI,Education,Manager,71385640,38257103,3.65,16.06,44.34,39.31,5451806
+2025-07-20,DALL·E,OpenAI,Image Generation,Technology,Researcher,48369428,14862634,3.34,14.71,32.36,18.81,16710408
+2025-11-29,Gemini,Google,Conversational AI,Design,Analyst,37474983,10160398,3.04,18.42,31.52,13.9,5746852
+2024-04-24,Runway,Runway,Video Generation,Finance,Marketer,48167705,22746263,5.49,19.05,31.57,15.28,16053159
+2025-04-09,Claude,Anthropic,Conversational AI,Technology,Researcher,31658609,16149743,6.57,15.23,40.09,32.94,8784864
+2025-05-27,DALL·E,OpenAI,Image Generation,Marketing,Manager,67134783,24775094,2.25,22.73,11.66,25.26,13659641
+2025-10-02,Gemini,Google,Conversational AI,Finance,Researcher,159370901,55532121,2.78,24.64,60.34,35.11,21927519
+2025-09-15,Perplexity,Perplexity,AI Search,Marketing,Designer,171793897,85343801,3.8,7.54,41.33,31.95,21566552
+2024-06-14,Runway,Runway,Video Generation,Design,Manager,89890726,24774265,2.26,15.63,42.44,27.31,27338643
+2025-09-05,ChatGPT,OpenAI,Conversational AI,Finance,Marketer,169720908,91795430,5.57,5.82,33.93,20.17,52683902
+2024-04-24,ChatGPT,OpenAI,Conversational AI,Finance,Analyst,8695961,2240124,6.81,21.72,51.76,19.31,962234
+2024-02-29,Midjourney,Midjourney,Image Generation,Marketing,Manager,140021056,53586851,3.2,6.88,20.97,37.71,38281015
+2024-03-28,Gemini,Google,Conversational AI,Healthcare,Marketer,76709884,36158667,4.77,17.23,35.18,13.67,13392812
+2025-06-29,Gemini,Google,Conversational AI,Marketing,Designer,38698788,11069764,3.71,6.84,15.65,15.9,15201994
+2025-07-16,GitHub Copilot,Microsoft,Code Generation,Marketing,Analyst,162512907,41464896,5.82,21.14,30.78,21.26,45084458
+2025-09-13,Perplexity,Perplexity,AI Search,Education,Designer,55018037,24236991,2.23,12.49,47.55,22.61,19243738
+2025-12-07,Perplexity,Perplexity,AI Search,Marketing,Researcher,149713028,68147743,5.08,23.88,66.66,35.35,40832919
+2025-02-12,DALL·E,OpenAI,Image Generation,Healthcare,Researcher,60723671,27516962,4.87,7.57,58.67,33.72,16339457
+2025-03-24,Runway,Runway,Video Generation,Design,Marketer,39045504,21020427,6.53,8.92,14.16,8.53,2201293
+2024-09-10,Gemini,Google,Conversational AI,Marketing,Developer,142193970,61922084,3.68,18.11,33.12,28.86,24061864
+2024-01-22,Runway,Runway,Video Generation,Design,Manager,50932658,17039848,2.59,18.93,47.74,35.71,15650325
+2025-08-25,Midjourney,Midjourney,Image Generation,Marketing,Developer,134195004,44903040,2.89,20.01,58.41,39.67,26089680
+2025-12-25,Gemini,Google,Conversational AI,Healthcare,Developer,5070640,2448733,3.7,23.62,61.5,20.01,1586120
+2024-03-10,Midjourney,Midjourney,Image Generation,Technology,Analyst,24511512,7879736,3.89,15.69,39.79,18.64,3778996
+2025-06-10,Gemini,Google,Conversational AI,Marketing,Analyst,165996370,60880912,2.05,23.11,15.48,16.18,63497211
+2024-08-07,GitHub Copilot,Microsoft,Code Generation,Design,Designer,61294783,24196500,4.47,6.67,15.5,26.09,14943427
+2025-08-13,Character AI,Character AI,Conversational AI,Education,Designer,113352980,53923413,5.96,20.79,15.47,22.3,7951208
+2025-02-20,GitHub Copilot,Microsoft,Code Generation,Marketing,Developer,22310852,10510880,4.73,19.12,68.12,29.08,7651224
+2025-11-05,Gemini,Google,Conversational AI,Education,Analyst,170883132,85705448,4.13,9.45,33.8,36.22,17312458
+2025-02-24,Notion AI,Notion,Productivity AI,Education,Researcher,62235484,17142845,6.93,12.49,32.24,33.45,23745139
+2025-11-20,ChatGPT,OpenAI,Conversational AI,Healthcare,Researcher,131223660,62464227,3.88,6.67,56.63,24.54,26044970
+2024-03-03,Gemini,Google,Conversational AI,Education,Researcher,139666073,48754040,4.17,10.07,34.31,25.0,43204421
+2024-04-21,Runway,Runway,Video Generation,Marketing,Designer,78851335,22492964,5.25,19.92,45.0,38.68,14288232
+2025-07-03,Midjourney,Midjourney,Image Generation,Education,Designer,158382256,43534118,4.64,13.73,58.13,39.23,38740579
+2024-07-06,Notion AI,Notion,Productivity AI,Finance,Marketer,48750190,25220566,4.64,24.86,14.43,24.38,18976298
+2024-03-18,Midjourney,Midjourney,Image Generation,Education,Manager,104204497,31247242,3.08,10.89,69.75,29.39,19222670
+2024-02-21,Gemini,Google,Conversational AI,Healthcare,Manager,177891082,59467024,6.75,22.81,37.34,26.7,26164827
+2024-04-05,ChatGPT,OpenAI,Conversational AI,Marketing,Designer,7667867,3404950,3.94,9.59,25.96,17.61,1081034
+2025-05-12,Notion AI,Notion,Productivity AI,Education,Designer,72606426,33358914,4.68,11.19,58.83,28.97,7762783
+2024-03-01,Notion AI,Notion,Productivity AI,Marketing,Marketer,159306093,43468278,6.7,13.33,44.87,37.17,12579119
+2025-02-03,ChatGPT,OpenAI,Conversational AI,Finance,Marketer,12136029,6187180,2.23,5.53,32.59,33.37,4800365
+2025-03-09,DALL·E,OpenAI,Image Generation,Healthcare,Researcher,114164720,41444269,5.75,12.86,59.75,24.92,8246019
+2025-11-08,Perplexity,Perplexity,AI Search,Healthcare,Marketer,163148712,61090358,3.37,6.13,61.88,33.45,65243363
+2024-07-13,Claude,Anthropic,Conversational AI,Finance,Designer,168920642,70377324,5.84,23.9,60.98,13.66,35083203
+2025-08-16,ChatGPT,OpenAI,Conversational AI,Healthcare,Manager,22864557,7440875,3.37,9.14,62.69,31.49,1518521
+2024-11-17,ChatGPT,OpenAI,Conversational AI,Technology,Developer,85197726,24201886,5.36,15.41,56.34,23.21,29671260
+2025-05-03,Character AI,Character AI,Conversational AI,Design,Manager,135883819,56837672,6.38,13.07,18.04,6.01,42708017
+2024-02-28,Claude,Anthropic,Conversational AI,Design,Developer,66681549,30755126,3.06,7.73,10.87,17.27,17101896
+2024-03-11,Claude,Anthropic,Conversational AI,Design,Developer,79062621,32925208,2.46,19.53,42.85,20.78,29147617
+2025-02-17,Midjourney,Midjourney,Image Generation,Technology,Manager,106370985,54111889,6.75,7.94,65.6,22.22,14932947
+2025-08-15,Midjourney,Midjourney,Image Generation,Design,Developer,97924887,25828509,5.1,11.95,22.55,25.29,16602882
+2024-03-24,Character AI,Character AI,Conversational AI,Education,Researcher,165045166,47642584,2.64,8.04,18.33,27.43,18758708
+2025-08-01,Character AI,Character AI,Conversational AI,Design,Analyst,147452407,55073232,6.37,15.3,68.39,26.07,18925099
+2024-07-28,DALL·E,OpenAI,Image Generation,Healthcare,Researcher,44902996,13501456,3.39,8.54,15.32,9.22,9486771
+2024-09-01,Runway,Runway,Video Generation,Finance,Marketer,85890201,44513900,2.64,11.6,29.29,8.23,18758496
+2025-11-18,Claude,Anthropic,Conversational AI,Healthcare,Analyst,6222869,1708349,6.37,23.42,13.66,14.69,2067053
+2024-11-19,GitHub Copilot,Microsoft,Code Generation,Technology,Developer,154370722,47138073,3.05,12.41,39.07,26.64,27650848
+2025-09-28,GitHub Copilot,Microsoft,Code Generation,Design,Developer,112523287,52453272,2.31,7.95,17.99,29.05,38882898
+2025-07-04,Gemini,Google,Conversational AI,Marketing,Manager,142926382,37038177,6.34,12.08,33.83,8.67,44034449
+2024-05-15,DALL·E,OpenAI,Image Generation,Finance,Developer,91205129,38232234,6.2,6.78,42.12,13.16,15507097
+2025-01-13,Midjourney,Midjourney,Image Generation,Finance,Designer,161637208,73339762,5.95,14.97,15.22,23.8,41281236
+2025-07-10,GitHub Copilot,Microsoft,Code Generation,Healthcare,Analyst,108231399,41073584,2.64,10.68,31.78,27.61,27033217
+2025-10-31,Character AI,Character AI,Conversational AI,Design,Developer,192246519,76797545,3.65,23.67,10.45,12.89,34195827
+2024-11-02,Perplexity,Perplexity,AI Search,Healthcare,Developer,158250307,79955216,2.44,21.12,13.34,34.48,10772480
+2024-09-27,Claude,Anthropic,Conversational AI,Technology,Developer,83350878,31099800,6.91,7.24,33.87,38.93,29416816
+2024-06-08,Perplexity,Perplexity,AI Search,Finance,Analyst,24636869,13365997,4.45,19.46,59.25,30.15,5845413
+2024-08-03,Character AI,Character AI,Conversational AI,Healthcare,Analyst,173016921,57786566,5.85,8.74,29.42,19.89,39389660
+2025-12-04,Midjourney,Midjourney,Image Generation,Healthcare,Analyst,133161931,37878050,5.05,10.77,44.87,10.4,29082437
+2025-05-15,Perplexity,Perplexity,AI Search,Finance,Developer,144970538,62071300,3.85,14.09,42.92,24.21,17484267
+2025-10-11,Gemini,Google,Conversational AI,Education,Analyst,113955219,37194094,5.41,20.2,45.74,21.51,22123758
+2024-01-04,ChatGPT,OpenAI,Conversational AI,Finance,Designer,161200541,45460128,6.25,19.92,34.51,37.65,63968455
+2024-06-14,DALL·E,OpenAI,Image Generation,Healthcare,Marketer,80169697,24401244,2.33,19.82,44.47,34.46,7930413
+2025-12-23,Perplexity,Perplexity,AI Search,Education,Manager,199421608,94755292,6.0,21.5,21.18,13.25,54205883
+2024-04-24,ChatGPT,OpenAI,Conversational AI,Technology,Researcher,146158973,52273631,6.39,12.85,59.0,20.37,26590782
+2025-07-12,Claude,Anthropic,Conversational AI,Technology,Analyst,113146354,49471032,4.7,13.77,44.65,17.44,21160488
+2025-07-19,Character AI,Character AI,Conversational AI,Marketing,Marketer,141826817,58583815,6.53,17.48,17.01,37.89,38250383
+2024-02-12,Claude,Anthropic,Conversational AI,Finance,Analyst,101231367,46375636,2.83,22.57,39.73,30.95,25368863
+2025-01-01,ChatGPT,OpenAI,Conversational AI,Marketing,Researcher,119567717,56880866,5.53,20.57,18.59,12.16,35861040
+2025-11-13,Midjourney,Midjourney,Image Generation,Technology,Analyst,12583354,5994591,2.51,15.73,32.73,21.0,3289103
+2025-02-20,Perplexity,Perplexity,AI Search,Design,Researcher,14828366,7253867,2.75,9.59,53.34,30.2,4068928
+2024-08-30,Claude,Anthropic,Conversational AI,Marketing,Designer,32695858,13720898,5.58,16.98,59.61,38.57,5554486
+2024-01-26,Notion AI,Notion,Productivity AI,Marketing,Researcher,176158661,65223699,4.31,23.95,19.2,25.52,39998768
+2025-02-25,Runway,Runway,Video Generation,Healthcare,Researcher,30836512,7876664,6.36,23.64,43.91,29.38,11498157
+2024-09-30,Midjourney,Midjourney,Image Generation,Marketing,Researcher,89776775,39987488,5.86,12.49,14.14,7.71,7764473
+2025-01-26,Gemini,Google,Conversational AI,Technology,Marketer,124999784,65958705,4.25,7.26,69.09,34.36,11703972
+2024-07-23,Midjourney,Midjourney,Image Generation,Education,Analyst,89380672,45670744,4.59,16.83,33.94,6.92,14955087
+2024-08-21,DALL·E,OpenAI,Image Generation,Marketing,Developer,167306360,42059080,3.67,12.96,42.24,37.19,28646378
+2025-02-12,Midjourney,Midjourney,Image Generation,Finance,Analyst,152975377,60310709,6.59,16.74,11.97,36.95,20939155
+2024-10-12,Gemini,Google,Conversational AI,Finance,Researcher,69991256,27962229,4.09,23.3,31.74,25.32,18988102
+2025-02-13,Perplexity,Perplexity,AI Search,Healthcare,Manager,61240283,19217460,4.58,24.51,37.54,24.51,21508886
+2024-01-29,Runway,Runway,Video Generation,Technology,Analyst,155623294,85446879,4.51,16.91,14.02,31.25,19214334
+2025-08-17,Claude,Anthropic,Conversational AI,Finance,Developer,104017426,36907057,4.34,17.5,32.66,34.28,26587765
+2025-09-02,Gemini,Google,Conversational AI,Education,Analyst,194170432,93717967,4.27,15.49,36.45,19.03,47741483
+2025-03-22,Runway,Runway,Video Generation,Design,Manager,134880894,37887293,3.67,6.51,55.19,14.53,49110220
+2025-01-29,Gemini,Google,Conversational AI,Design,Designer,119153633,44399056,2.13,8.12,52.96,28.06,7087686
+2024-02-15,DALL·E,OpenAI,Image Generation,Healthcare,Marketer,153056822,49922018,2.98,15.11,45.7,16.87,38157866
+2025-06-16,ChatGPT,OpenAI,Conversational AI,Design,Researcher,58517362,26088434,3.19,6.99,24.59,30.28,20451453
+2025-01-07,Midjourney,Midjourney,Image Generation,Education,Developer,81106218,43699608,6.72,7.82,34.38,16.34,6522866
+2025-09-30,Runway,Runway,Video Generation,Finance,Researcher,40393865,11134672,3.04,5.53,20.89,25.41,7977731
+2024-11-03,Gemini,Google,Conversational AI,Design,Analyst,80899393,42325526,5.12,11.72,59.51,17.71,5014131
+2024-11-30,Notion AI,Notion,Productivity AI,Education,Researcher,82973011,36279507,4.05,16.04,36.17,15.31,31692259
+2025-07-21,DALL·E,OpenAI,Image Generation,Marketing,Designer,63436437,30698644,2.57,16.32,69.12,21.49,7215101
+2025-11-11,Notion AI,Notion,Productivity AI,Education,Researcher,101504946,40981332,5.71,18.98,34.15,12.63,27991913
+2025-09-22,Claude,Anthropic,Conversational AI,Design,Analyst,36251097,14779827,2.86,10.45,11.1,37.0,3306566
+2025-07-15,Notion AI,Notion,Productivity AI,Technology,Analyst,65200291,26042771,2.34,13.1,39.85,30.21,5692152
+2024-08-03,DALL·E,OpenAI,Image Generation,Education,Manager,69504149,20230273,6.5,22.48,45.84,26.02,19653190
+2025-11-01,Character AI,Character AI,Conversational AI,Finance,Marketer,51361481,26930035,4.09,12.66,41.14,6.64,5557270
+2025-03-28,GitHub Copilot,Microsoft,Code Generation,Healthcare,Designer,92182130,25543768,5.85,6.36,60.22,20.3,34147006
+2025-04-29,Perplexity,Perplexity,AI Search,Healthcare,Designer,151170042,51267281,4.83,14.52,49.82,37.79,46318536
+2024-10-17,Gemini,Google,Conversational AI,Design,Researcher,122855520,40661905,4.7,8.24,60.49,34.62,47217394
+2024-12-09,Character AI,Character AI,Conversational AI,Technology,Designer,132440874,46390484,5.85,7.13,14.51,30.49,29590199
+2024-08-18,DALL·E,OpenAI,Image Generation,Marketing,Designer,8875754,3812010,4.3,6.52,14.67,5.08,3449959
+2024-02-17,ChatGPT,OpenAI,Conversational AI,Marketing,Marketer,27564965,11772147,3.8,6.83,65.04,9.79,10545889
+2024-03-15,Character AI,Character AI,Conversational AI,Education,Marketer,41532022,16878206,2.43,24.16,55.5,27.36,13110103
+2024-07-18,Character AI,Character AI,Conversational AI,Healthcare,Researcher,162210084,74240792,6.25,9.99,39.37,12.74,64183902
+2025-05-21,Notion AI,Notion,Productivity AI,Education,Designer,33172140,14959813,2.22,16.77,69.96,24.45,7152694
+2025-11-02,Claude,Anthropic,Conversational AI,Healthcare,Developer,6524102,1697465,5.49,10.95,65.46,38.99,2482376
+2025-03-11,Gemini,Google,Conversational AI,Marketing,Designer,162686353,77035138,2.27,14.1,41.35,27.56,45154991
+2025-04-20,Perplexity,Perplexity,AI Search,Technology,Manager,187574050,78444060,4.41,22.7,41.82,20.44,35933543
+2024-05-04,Midjourney,Midjourney,Image Generation,Education,Designer,47639398,16415922,4.7,20.81,29.13,26.91,17154576
+2025-11-14,GitHub Copilot,Microsoft,Code Generation,Design,Manager,12152747,3887516,2.12,22.4,11.28,35.61,2857451
+2024-11-20,Character AI,Character AI,Conversational AI,Education,Manager,11733215,6215987,2.35,5.19,13.16,8.1,741056
+2025-03-12,Perplexity,Perplexity,AI Search,Design,Marketer,186596907,81776400,6.37,24.68,56.1,19.62,36848215
+2025-05-01,Claude,Anthropic,Conversational AI,Education,Analyst,197293440,63456109,2.55,12.09,27.23,15.37,25995918
+2025-10-14,Midjourney,Midjourney,Image Generation,Finance,Manager,185788888,61901084,6.55,5.9,16.57,18.71,17381134
+2025-10-03,GitHub Copilot,Microsoft,Code Generation,Marketing,Analyst,86242298,46138625,5.93,6.79,35.05,35.77,32828666
+2024-03-20,GitHub Copilot,Microsoft,Code Generation,Healthcare,Analyst,133425994,69530579,6.95,19.87,13.9,19.06,45797005
+2024-10-05,Midjourney,Midjourney,Image Generation,Finance,Analyst,189980789,82132691,4.56,9.61,20.59,12.72,21895930
+2024-03-23,Perplexity,Perplexity,AI Search,Marketing,Designer,132064322,65749769,6.0,17.6,22.98,23.14,34210724
+2025-01-27,Midjourney,Midjourney,Image Generation,Healthcare,Designer,112509488,33996831,3.98,20.16,51.76,10.39,37751612
+2024-03-06,Midjourney,Midjourney,Image Generation,Education,Marketer,163658533,71499338,5.74,5.7,63.7,35.1,34384859
+2025-07-09,Runway,Runway,Video Generation,Education,Marketer,74448631,24544225,2.65,22.77,67.34,35.17,24816008
+2024-07-30,ChatGPT,OpenAI,Conversational AI,Education,Marketer,134888295,71420229,5.68,10.63,25.16,5.18,39589714
+2025-12-13,Character AI,Character AI,Conversational AI,Technology,Manager,145026769,39782853,3.1,18.67,14.57,34.79,32384663
+2025-05-03,Notion AI,Notion,Productivity AI,Technology,Analyst,190055455,76938953,6.53,16.43,49.73,24.03,67008328
+2025-02-03,DALL·E,OpenAI,Image Generation,Education,Manager,20590661,8367593,6.34,9.91,19.44,10.61,3436645
+2025-09-09,Perplexity,Perplexity,AI Search,Marketing,Marketer,47827096,25301830,2.53,18.98,21.35,35.86,18483276
+2024-10-06,Midjourney,Midjourney,Image Generation,Education,Marketer,125130296,32380490,6.13,7.58,30.11,31.02,13297091
+2025-02-02,ChatGPT,OpenAI,Conversational AI,Finance,Researcher,28480675,11872298,5.78,10.17,21.59,7.94,4678000
+2024-06-18,Notion AI,Notion,Productivity AI,Education,Designer,34263888,9756750,3.88,5.18,59.12,9.5,5111145
+2025-06-30,Character AI,Character AI,Conversational AI,Technology,Marketer,84146438,34700305,6.81,11.84,47.96,37.62,7226361
+2025-07-31,Character AI,Character AI,Conversational AI,Healthcare,Developer,6656671,3203564,6.74,8.33,56.26,29.8,1436182
+2025-10-20,Gemini,Google,Conversational AI,Education,Designer,57374647,15130991,6.36,24.47,68.13,31.24,5481010
+2024-07-05,GitHub Copilot,Microsoft,Code Generation,Technology,Analyst,40490172,14782300,2.33,21.43,32.31,33.66,5602951
+2024-12-01,Notion AI,Notion,Productivity AI,Marketing,Marketer,9421590,3615731,3.37,24.94,35.57,20.8,1010638
+2024-12-11,Runway,Runway,Video Generation,Education,Analyst,197455542,98288675,3.49,21.8,56.37,13.05,18949274
+2024-09-15,Notion AI,Notion,Productivity AI,Technology,Marketer,62396048,33629660,2.16,19.63,64.57,35.01,24183595
+2025-07-06,ChatGPT,OpenAI,Conversational AI,Technology,Analyst,48353746,16066236,6.92,13.19,63.65,13.05,6024231
+2025-10-27,Midjourney,Midjourney,Image Generation,Technology,Researcher,138719871,70807733,5.57,16.26,38.29,24.01,14667685
+2024-02-01,ChatGPT,OpenAI,Conversational AI,Marketing,Designer,74583832,38081531,5.88,20.42,60.69,31.64,20076260
+2025-09-28,ChatGPT,OpenAI,Conversational AI,Marketing,Designer,31821567,10763657,6.56,24.35,21.13,21.17,1604797
+2025-04-29,Claude,Anthropic,Conversational AI,Healthcare,Developer,158876934,45685973,5.43,13.61,22.03,22.21,11514308
+2024-08-11,Character AI,Character AI,Conversational AI,Education,Researcher,88629045,30823200,4.95,13.66,69.06,10.24,18843377
+2025-01-12,DALL·E,OpenAI,Image Generation,Marketing,Manager,80134271,29542582,6.87,19.44,49.42,31.5,30725644
+2024-04-27,Character AI,Character AI,Conversational AI,Marketing,Analyst,145955048,38223532,4.4,7.1,24.52,39.53,14577032
+2025-08-15,Gemini,Google,Conversational AI,Technology,Analyst,197656693,86068958,5.51,16.19,10.59,16.43,45698044
+2025-11-24,Character AI,Character AI,Conversational AI,Education,Marketer,113948256,58656009,2.41,21.49,31.47,16.27,44680619
+2024-03-18,Midjourney,Midjourney,Image Generation,Design,Researcher,62376857,28496211,6.0,9.0,20.05,8.66,17013324
+2024-04-14,Midjourney,Midjourney,Image Generation,Healthcare,Analyst,86500098,44881993,4.97,17.33,46.78,15.46,32638271
+2024-05-03,Character AI,Character AI,Conversational AI,Design,Developer,47307399,21961328,6.01,11.79,58.89,7.8,17181376
+2025-06-29,Runway,Runway,Video Generation,Education,Researcher,155220165,76863369,4.26,17.87,41.58,30.61,12195724
+2024-03-11,Runway,Runway,Video Generation,Design,Researcher,137193291,44468594,2.8,22.44,23.15,39.16,23036609
+2024-01-13,Runway,Runway,Video Generation,Education,Marketer,175503798,66708396,2.22,8.23,11.25,27.86,29188057
+2025-03-19,Gemini,Google,Conversational AI,Finance,Researcher,187444343,101676924,5.25,8.99,50.81,7.53,11383190
+2025-12-25,GitHub Copilot,Microsoft,Code Generation,Marketing,Marketer,37997728,19080016,2.87,24.22,34.95,34.62,10261958
+2025-06-18,Claude,Anthropic,Conversational AI,Healthcare,Analyst,81123517,44317361,2.2,22.34,44.72,20.35,24648584
+2025-07-05,Character AI,Character AI,Conversational AI,Education,Marketer,192641571,98637680,6.5,13.43,26.61,25.73,71147766
+2025-08-29,Notion AI,Notion,Productivity AI,Finance,Analyst,104480843,38151612,4.33,21.72,24.15,32.16,20045544
+2024-03-29,Midjourney,Midjourney,Image Generation,Finance,Marketer,174030109,52888608,3.19,24.43,20.86,34.9,38686414
+2025-04-20,Midjourney,Midjourney,Image Generation,Design,Manager,154865973,79171352,4.23,15.3,31.55,25.75,16606797
+2024-12-10,Notion AI,Notion,Productivity AI,Technology,Marketer,74069690,25453635,4.0,22.16,10.54,25.59,19224780
+2024-07-05,Runway,Runway,Video Generation,Education,Designer,98028003,53027886,4.27,9.72,14.41,10.94,22734740
+2024-09-21,Runway,Runway,Video Generation,Finance,Analyst,110240329,49698227,2.73,13.99,45.27,38.2,15255577
+2025-12-19,Character AI,Character AI,Conversational AI,Finance,Manager,188048147,68413340,5.03,12.13,42.01,32.36,55828666
+2025-06-13,ChatGPT,OpenAI,Conversational AI,Marketing,Developer,43090551,18339610,6.34,9.12,16.72,14.44,3015493
+2025-02-20,Midjourney,Midjourney,Image Generation,Education,Manager,138872126,44347323,2.26,17.8,23.48,11.3,11247872
+2025-12-08,Midjourney,Midjourney,Image Generation,Education,Researcher,180273120,72500520,2.21,7.97,69.2,38.78,9325347
+2025-04-03,GitHub Copilot,Microsoft,Code Generation,Technology,Developer,66468641,23060576,6.87,16.6,25.25,23.26,11294931
+2024-08-14,DALL·E,OpenAI,Image Generation,Education,Researcher,143491173,41884409,2.15,11.16,52.28,12.06,40995622
+2024-11-09,Midjourney,Midjourney,Image Generation,Healthcare,Manager,144208689,44200644,5.65,8.12,24.07,38.72,20096531
+2025-04-29,Runway,Runway,Video Generation,Design,Manager,162334720,81400243,6.72,18.66,39.83,26.62,57485442
+2025-03-11,Runway,Runway,Video Generation,Healthcare,Manager,39831079,19141056,2.57,20.91,65.12,26.02,15108182
+2024-12-26,Runway,Runway,Video Generation,Healthcare,Marketer,66585037,24513902,5.26,7.13,49.47,39.98,4452821
+2024-11-09,DALL·E,OpenAI,Image Generation,Finance,Designer,175399304,89441647,6.97,20.05,15.43,15.1,15468178
+2024-07-16,Gemini,Google,Conversational AI,Finance,Developer,114571681,42533831,3.64,18.35,58.47,31.68,37720981
+2025-12-07,Perplexity,Perplexity,AI Search,Marketing,Designer,27910282,10123106,3.48,17.98,29.7,27.06,7352716
+2025-05-10,Midjourney,Midjourney,Image Generation,Finance,Researcher,9032654,4142737,3.94,13.97,24.25,18.06,1170129
+2025-06-21,Character AI,Character AI,Conversational AI,Design,Analyst,50938649,21705901,2.84,17.85,55.56,22.52,12216477
+2024-07-17,Gemini,Google,Conversational AI,Finance,Designer,65037447,26387287,4.4,5.51,30.47,18.31,12330317
+2024-07-02,Runway,Runway,Video Generation,Finance,Developer,80902244,26197837,4.38,12.89,42.96,31.14,24304799
+2024-05-09,Perplexity,Perplexity,AI Search,Finance,Developer,96199914,24576170,2.98,5.15,48.85,36.43,13008037
+2025-07-20,ChatGPT,OpenAI,Conversational AI,Finance,Researcher,26794866,7183173,6.67,12.03,16.09,22.01,3747846
+2025-10-15,Claude,Anthropic,Conversational AI,Education,Developer,154777971,69809324,6.65,15.65,44.86,8.14,46614872
+2025-08-10,ChatGPT,OpenAI,Conversational AI,Finance,Marketer,111967041,37149231,4.07,7.44,20.87,28.84,12708642
+2025-03-27,GitHub Copilot,Microsoft,Code Generation,Finance,Designer,113075916,34530618,3.48,20.87,21.11,37.12,22455135
+2024-09-15,ChatGPT,OpenAI,Conversational AI,Education,Developer,110394037,54291540,4.75,5.87,47.99,38.3,28764726
+2025-02-14,Gemini,Google,Conversational AI,Education,Developer,33728437,13644925,4.97,20.87,48.8,11.12,5945324
+2025-10-06,Character AI,Character AI,Conversational AI,Healthcare,Developer,137676265,71592612,3.77,9.74,56.83,14.62,46522876
+2024-06-01,Claude,Anthropic,Conversational AI,Design,Analyst,187750409,92534477,5.83,7.99,35.44,10.35,24845472
+2024-09-11,Gemini,Google,Conversational AI,Technology,Manager,157007328,49460753,2.48,5.47,48.52,26.25,37892791
+2025-09-12,Notion AI,Notion,Productivity AI,Design,Manager,195898825,64071679,5.16,6.17,18.51,14.61,50731217
+2025-06-19,Midjourney,Midjourney,Image Generation,Education,Marketer,130923138,50119352,4.23,19.49,10.95,16.94,44061850
+2024-10-31,GitHub Copilot,Microsoft,Code Generation,Design,Marketer,179888515,84062199,4.89,10.48,14.77,8.0,65293559
+2025-08-05,DALL·E,OpenAI,Image Generation,Design,Developer,23757506,8798743,3.83,11.87,47.03,20.48,8104922
+2024-04-11,Character AI,Character AI,Conversational AI,Marketing,Researcher,196566779,96338744,3.17,15.8,62.8,27.78,46494967
+2024-09-27,Midjourney,Midjourney,Image Generation,Healthcare,Developer,55825596,21607720,2.95,6.05,32.71,17.7,22241931
+2024-09-02,Claude,Anthropic,Conversational AI,Marketing,Manager,43020566,16759164,2.3,16.25,67.46,11.14,12540568
+2024-06-09,Gemini,Google,Conversational AI,Technology,Marketer,62697272,18880868,4.05,13.45,59.31,5.04,9736797
+2025-12-06,GitHub Copilot,Microsoft,Code Generation,Design,Marketer,192846279,94231439,6.64,9.69,33.96,10.33,76631176
+2024-02-03,DALL·E,OpenAI,Image Generation,Marketing,Analyst,84885559,34971758,6.21,15.42,47.42,8.12,26683321
+2025-12-20,DALL·E,OpenAI,Image Generation,Education,Developer,16654304,7203751,4.53,8.19,13.79,9.12,2157982
+2024-09-27,Midjourney,Midjourney,Image Generation,Healthcare,Manager,130303532,46653996,2.44,23.74,43.23,15.69,24620009
+2025-03-11,Midjourney,Midjourney,Image Generation,Technology,Manager,46672086,24862971,6.37,8.24,57.18,25.11,11588743
+2025-10-25,Midjourney,Midjourney,Image Generation,Marketing,Analyst,73903155,23098664,6.65,7.33,59.05,18.32,26404933
+2024-03-14,Claude,Anthropic,Conversational AI,Technology,Designer,150694157,74108013,5.95,11.09,14.86,19.1,16686903
+2025-09-01,DALL·E,OpenAI,Image Generation,Healthcare,Manager,37002177,11732810,6.79,16.46,65.96,25.13,8058114
+2025-03-25,DALL·E,OpenAI,Image Generation,Technology,Marketer,10272864,5412023,4.44,17.13,55.89,11.12,2320620
+2025-12-17,DALL·E,OpenAI,Image Generation,Education,Analyst,106631912,53055798,5.33,7.44,38.69,22.71,14010684
+2025-07-06,Perplexity,Perplexity,AI Search,Education,Marketer,80013292,33194223,6.83,13.65,28.71,22.71,16309036
+2025-09-04,Gemini,Google,Conversational AI,Technology,Marketer,190390907,96230150,2.0,5.35,46.15,17.77,35272065
+2025-09-10,Runway,Runway,Video Generation,Finance,Developer,13336900,6458106,4.3,6.16,69.69,7.02,3911210
+2024-08-22,Gemini,Google,Conversational AI,Healthcare,Manager,79085474,21542008,5.91,10.31,20.67,29.21,21061892
+2024-01-22,Character AI,Character AI,Conversational AI,Healthcare,Analyst,40174147,22055970,6.07,17.3,28.38,26.84,9419411
+2024-02-11,Character AI,Character AI,Conversational AI,Marketing,Marketer,163129841,47179289,6.43,14.0,21.68,17.87,31801414
+2025-10-29,Perplexity,Perplexity,AI Search,Education,Analyst,69587277,21089547,3.94,24.28,24.91,9.68,13674123
+2025-08-22,Claude,Anthropic,Conversational AI,Education,Researcher,178249253,58455766,5.8,7.74,42.12,12.53,9668644
+2024-04-03,GitHub Copilot,Microsoft,Code Generation,Education,Analyst,23463212,12734942,6.01,24.19,39.27,8.84,5673071
+2024-12-07,Notion AI,Notion,Productivity AI,Finance,Researcher,77487614,30979559,3.33,7.98,17.63,35.26,10477665
+2024-06-13,Gemini,Google,Conversational AI,Finance,Marketer,119721361,47027201,3.88,12.89,37.57,32.48,43366625
+2024-10-22,GitHub Copilot,Microsoft,Code Generation,Healthcare,Marketer,81599400,22900452,5.29,23.86,58.53,7.67,12058653
+2024-02-07,Perplexity,Perplexity,AI Search,Education,Developer,170039929,55418993,5.91,21.5,39.73,18.52,35290690
+2024-09-15,Runway,Runway,Video Generation,Finance,Developer,174499568,75764235,2.33,15.37,19.01,30.81,40008854
+2025-06-10,Notion AI,Notion,Productivity AI,Technology,Researcher,183983756,48094559,5.73,18.18,58.13,8.69,11489749
+2025-04-18,Perplexity,Perplexity,AI Search,Education,Developer,41847763,19720863,3.77,10.93,30.98,32.11,11779296
+2025-06-14,Midjourney,Midjourney,Image Generation,Finance,Manager,186854770,56473640,2.49,18.21,55.86,14.28,10712521
+2025-10-02,GitHub Copilot,Microsoft,Code Generation,Education,Developer,89489183,36189181,6.49,20.65,23.67,39.16,25376683
+2024-09-30,Midjourney,Midjourney,Image Generation,Design,Designer,49786626,14259682,5.08,20.49,48.63,23.56,3220344
+2025-03-24,DALL·E,OpenAI,Image Generation,Healthcare,Marketer,138095793,47872929,2.63,14.49,16.84,22.01,51385998
+2024-01-30,Gemini,Google,Conversational AI,Healthcare,Manager,94198479,46489863,5.28,7.56,30.3,37.48,12115381
+2025-12-27,Midjourney,Midjourney,Image Generation,Marketing,Analyst,9264423,3516988,4.2,17.26,66.58,13.42,857195
+2024-01-15,Perplexity,Perplexity,AI Search,Design,Marketer,47822943,19072476,2.06,24.85,50.29,16.09,17108372
+2024-08-18,Gemini,Google,Conversational AI,Technology,Marketer,41213515,21665036,3.26,20.1,37.63,34.47,12568957
+2025-10-25,Gemini,Google,Conversational AI,Marketing,Marketer,118590918,36072793,2.27,11.4,55.19,14.43,28324809
+2025-06-05,DALL·E,OpenAI,Image Generation,Healthcare,Analyst,178719308,53516503,2.66,19.52,59.07,12.47,40577940
+2025-05-09,Notion AI,Notion,Productivity AI,Education,Designer,126131095,44488340,4.07,20.16,54.61,26.42,10982959
+2025-07-18,GitHub Copilot,Microsoft,Code Generation,Marketing,Marketer,119114582,54395530,6.37,17.73,55.67,10.6,25198108
+2025-09-05,Midjourney,Midjourney,Image Generation,Design,Researcher,45078991,22247639,5.71,22.63,26.67,11.79,16135383
+2024-03-12,Claude,Anthropic,Conversational AI,Finance,Marketer,144845473,45077459,4.78,19.66,46.96,11.58,25258819
+2025-06-03,Runway,Runway,Video Generation,Finance,Developer,150134604,61796709,4.62,21.96,60.4,34.14,8086409
+2024-11-01,DALL·E,OpenAI,Image Generation,Design,Manager,93362401,44590155,5.39,20.13,60.52,21.46,21073534
+2024-06-01,GitHub Copilot,Microsoft,Code Generation,Education,Manager,49564078,19061511,5.61,22.72,45.58,18.7,9636131
+2024-12-19,GitHub Copilot,Microsoft,Code Generation,Finance,Manager,39867175,12100157,2.15,8.34,20.88,18.57,7607234
+2025-01-21,Perplexity,Perplexity,AI Search,Education,Analyst,191714627,77267304,5.62,7.08,23.53,29.6,13128883
+2025-12-15,Midjourney,Midjourney,Image Generation,Marketing,Manager,163351005,80286479,3.35,21.5,39.9,7.7,11515073
+2024-08-27,Notion AI,Notion,Productivity AI,Education,Developer,98365356,46603298,6.91,9.2,59.51,23.21,17775791
+2025-04-29,Runway,Runway,Video Generation,Healthcare,Marketer,72399862,34075116,3.18,12.43,13.75,33.05,23045309
+2025-11-10,Notion AI,Notion,Productivity AI,Healthcare,Designer,80441964,24297014,5.19,14.92,20.7,29.01,31926953
+2024-02-07,GitHub Copilot,Microsoft,Code Generation,Marketing,Manager,42937226,20266195,6.75,9.06,43.93,39.29,4630906
+2024-12-05,Character AI,Character AI,Conversational AI,Technology,Marketer,59769258,15376091,6.16,10.46,41.08,15.46,22666758
+2025-06-22,Gemini,Google,Conversational AI,Education,Developer,44929257,22726045,3.13,12.54,37.7,21.83,9089779
+2025-02-23,Claude,Anthropic,Conversational AI,Healthcare,Designer,84538531,24519892,2.4,19.56,39.79,20.29,25811970
+2025-04-25,Gemini,Google,Conversational AI,Finance,Analyst,71627397,19137699,3.13,7.63,33.93,37.29,15415730
+2025-12-10,Character AI,Character AI,Conversational AI,Education,Researcher,62563860,16935248,2.29,10.64,25.7,13.64,22972767
+2024-12-02,Gemini,Google,Conversational AI,Healthcare,Manager,165351113,54827935,5.8,13.99,56.6,7.29,36484709
+2024-11-20,Notion AI,Notion,Productivity AI,Healthcare,Researcher,149369335,39426062,5.1,16.24,30.76,16.03,47820623
+2025-07-08,GitHub Copilot,Microsoft,Code Generation,Technology,Manager,107755397,56027419,2.11,18.28,67.8,24.61,40719456
+2024-08-28,Gemini,Google,Conversational AI,Healthcare,Researcher,71006681,26672807,3.3,19.62,68.88,13.98,19808102
+2024-08-20,DALL·E,OpenAI,Image Generation,Healthcare,Developer,50516505,15526612,3.69,11.17,66.82,38.86,5761680
+2024-04-10,Notion AI,Notion,Productivity AI,Healthcare,Researcher,99640288,29431155,3.13,10.02,61.04,24.64,23234801
+2025-03-30,Gemini,Google,Conversational AI,Marketing,Researcher,176409980,89623662,5.61,6.35,52.47,24.02,13866507
+2024-01-30,DALL·E,OpenAI,Image Generation,Technology,Analyst,94338053,47553512,4.14,7.82,49.85,12.56,7938252
+2024-10-27,ChatGPT,OpenAI,Conversational AI,Finance,Analyst,162906799,63215768,5.75,10.81,57.22,8.92,28442008
+2024-05-29,Notion AI,Notion,Productivity AI,Marketing,Manager,179211682,47596288,5.93,9.03,25.52,10.76,29673023
+2025-08-02,Notion AI,Notion,Productivity AI,Healthcare,Designer,33997485,16190700,2.09,7.53,49.58,10.66,4740020
+2024-06-28,Claude,Anthropic,Conversational AI,Technology,Manager,44247228,17051634,6.92,20.44,11.63,7.28,9397048
+2025-09-26,Notion AI,Notion,Productivity AI,Healthcare,Designer,151974663,50870367,3.95,20.97,32.32,20.81,28735899
+2025-08-20,GitHub Copilot,Microsoft,Code Generation,Marketing,Designer,137748714,66489039,6.82,9.08,41.4,15.05,45112572
+2025-10-15,GitHub Copilot,Microsoft,Code Generation,Finance,Marketer,69825507,23247181,3.56,17.85,21.75,36.39,16204173
+2025-11-13,DALL·E,OpenAI,Image Generation,Technology,Marketer,48391803,22200694,5.97,11.34,61.43,36.72,7109557
+2025-11-24,DALL·E,OpenAI,Image Generation,Design,Designer,35284261,10310535,3.01,8.68,63.64,27.9,3642623
+2025-03-28,Gemini,Google,Conversational AI,Finance,Manager,17126467,8384741,6.84,22.14,17.06,30.89,2772490
+2025-10-16,DALL·E,OpenAI,Image Generation,Education,Researcher,188657022,74634169,2.61,19.5,29.38,39.9,74127845
+2025-04-12,DALL·E,OpenAI,Image Generation,Finance,Designer,138719610,41431388,2.06,16.2,41.64,30.18,50159667
+2025-05-09,Notion AI,Notion,Productivity AI,Technology,Designer,77613245,28228568,6.87,11.74,27.79,37.14,6889103
+2025-08-08,Notion AI,Notion,Productivity AI,Finance,Manager,46156155,15891796,4.36,21.43,37.56,17.52,10291638
+2025-12-17,DALL·E,OpenAI,Image Generation,Finance,Developer,72642498,37334362,4.63,9.89,16.78,8.05,21914578
+2024-10-08,Notion AI,Notion,Productivity AI,Technology,Manager,198783458,58162369,3.74,14.01,54.93,27.79,53139787
+2025-09-12,ChatGPT,OpenAI,Conversational AI,Healthcare,Marketer,176261589,83093368,6.03,21.87,25.24,6.09,54421322
+2024-08-23,DALL·E,OpenAI,Image Generation,Design,Analyst,193307361,67180340,5.43,6.39,20.49,34.95,25035786
+2025-10-13,Midjourney,Midjourney,Image Generation,Marketing,Manager,110403335,30007765,2.39,11.81,61.98,12.54,19445586
+2025-11-25,DALL·E,OpenAI,Image Generation,Healthcare,Researcher,30793044,8004861,3.52,18.06,66.3,35.49,9795965
+2025-10-05,Claude,Anthropic,Conversational AI,Technology,Researcher,170130082,45548615,6.49,18.02,62.45,5.01,18574525
+2024-11-12,ChatGPT,OpenAI,Conversational AI,Education,Developer,68391073,26270150,4.3,22.29,42.8,18.31,26801101
+2025-01-08,Character AI,Character AI,Conversational AI,Healthcare,Designer,183542074,69152142,2.21,19.8,65.08,14.8,64316737
+2024-10-29,Gemini,Google,Conversational AI,Finance,Researcher,186325906,100957505,6.13,18.99,60.37,39.36,49836697
+2024-06-28,Notion AI,Notion,Productivity AI,Marketing,Designer,18907579,9431448,3.41,22.46,16.75,29.63,4523533
+2025-01-09,Perplexity,Perplexity,AI Search,Design,Manager,151176935,49736415,2.23,16.34,27.03,33.86,11487074
+2024-06-17,DALL·E,OpenAI,Image Generation,Finance,Marketer,171865896,58430234,5.72,5.96,64.17,34.83,48763792
+2024-12-12,DALL·E,OpenAI,Image Generation,Technology,Marketer,136948141,48222419,6.95,17.52,41.88,34.34,20521900
+2024-05-24,Gemini,Google,Conversational AI,Marketing,Researcher,92217186,30462379,5.95,16.47,49.53,13.83,11718854
+2025-07-24,Notion AI,Notion,Productivity AI,Finance,Developer,139678524,56929045,2.16,22.37,13.88,38.45,8213053
+2024-01-15,Notion AI,Notion,Productivity AI,Finance,Manager,34851990,13213373,3.58,13.69,56.43,26.07,12629773
+2025-04-10,Gemini,Google,Conversational AI,Finance,Researcher,30254492,9111883,6.74,13.9,57.33,27.39,8675452
+2025-08-21,DALL·E,OpenAI,Image Generation,Education,Researcher,33748123,9492248,3.92,14.75,49.13,38.27,8782202
+2024-04-20,Runway,Runway,Video Generation,Healthcare,Designer,31912512,10553074,4.03,22.83,10.18,6.39,8342731
+2024-01-26,GitHub Copilot,Microsoft,Code Generation,Design,Manager,144071770,42069998,3.38,24.43,29.88,21.87,17091839
+2025-09-16,Runway,Runway,Video Generation,Marketing,Researcher,47812847,15979290,3.03,15.33,10.33,5.27,6056648
+2025-10-12,Gemini,Google,Conversational AI,Education,Researcher,162717034,81875531,3.42,14.26,36.31,12.65,30733813
+2025-10-26,DALL·E,OpenAI,Image Generation,Education,Developer,195644021,103598618,3.99,6.74,47.02,8.98,33421496
+2024-02-16,Claude,Anthropic,Conversational AI,Technology,Analyst,36834022,15559938,2.15,18.51,12.69,20.77,13823784
+2024-04-28,GitHub Copilot,Microsoft,Code Generation,Technology,Designer,177674604,65450495,4.11,13.22,64.46,29.99,46686991
+2024-05-18,Perplexity,Perplexity,AI Search,Education,Marketer,53491820,24901981,6.77,19.43,61.77,5.07,16109074
+2025-11-17,Runway,Runway,Video Generation,Healthcare,Researcher,78390510,20997478,5.02,18.73,16.87,18.43,16437139
+2025-03-05,Perplexity,Perplexity,AI Search,Design,Researcher,132924708,38057340,4.09,20.02,14.26,7.81,23151490
+2025-02-28,Claude,Anthropic,Conversational AI,Healthcare,Developer,23149286,8653263,5.23,17.93,63.28,25.95,5226038
+2025-09-22,GitHub Copilot,Microsoft,Code Generation,Education,Analyst,64576882,33837387,5.06,22.47,53.44,9.22,23626011
+2025-12-07,ChatGPT,OpenAI,Conversational AI,Finance,Designer,21938661,10940926,6.96,21.4,51.69,23.64,4543465
+2025-03-31,GitHub Copilot,Microsoft,Code Generation,Marketing,Analyst,99027062,41904288,2.22,7.46,43.52,17.01,30224120
+2025-12-03,Gemini,Google,Conversational AI,Finance,Manager,122216760,33024846,3.94,22.04,34.23,7.72,29318215
+2024-03-03,Runway,Runway,Video Generation,Education,Analyst,172439993,73646648,3.13,12.68,37.01,25.27,54451869
+2024-05-05,Midjourney,Midjourney,Image Generation,Education,Developer,161223510,55728525,4.91,12.42,46.06,29.7,46906651
+2025-10-19,Midjourney,Midjourney,Image Generation,Healthcare,Manager,55171169,16554553,4.15,7.85,63.41,17.11,5741162
+2024-02-21,ChatGPT,OpenAI,Conversational AI,Finance,Designer,114297308,46310047,3.89,5.13,33.15,32.71,29556837
+2025-08-01,Claude,Anthropic,Conversational AI,Marketing,Developer,171472560,77700422,5.03,12.29,23.07,39.58,35820715
+2024-07-31,Perplexity,Perplexity,AI Search,Design,Designer,8325315,2499325,6.86,9.57,68.65,23.62,811936
+2024-12-02,Midjourney,Midjourney,Image Generation,Marketing,Manager,163064281,42673727,2.15,12.76,19.6,5.82,51312214
+2024-10-10,ChatGPT,OpenAI,Conversational AI,Marketing,Designer,95293134,37769944,2.65,21.71,32.22,18.12,20574002
+2024-09-13,Perplexity,Perplexity,AI Search,Marketing,Developer,33465797,14419838,6.13,24.68,27.3,38.64,6235302
+2024-05-14,ChatGPT,OpenAI,Conversational AI,Technology,Analyst,50148268,27141378,5.87,24.6,38.67,23.63,5462045
+2025-08-25,Midjourney,Midjourney,Image Generation,Finance,Developer,95838394,48069161,3.78,21.54,52.54,11.2,21813415
+2024-09-28,Claude,Anthropic,Conversational AI,Technology,Designer,91963179,29475225,6.15,15.9,19.91,25.4,36776059
+2025-06-22,Notion AI,Notion,Productivity AI,Technology,Researcher,114613964,50186050,4.44,13.04,69.63,35.81,30738558
+2025-05-02,Gemini,Google,Conversational AI,Education,Analyst,34538040,16846150,4.31,19.62,18.88,34.84,10320299
+2025-08-30,Perplexity,Perplexity,AI Search,Technology,Marketer,142193333,45263681,6.82,23.19,53.33,23.67,50406001
+2024-08-14,Perplexity,Perplexity,AI Search,Design,Developer,29276628,13870037,4.75,6.15,50.85,21.34,1816949
+2024-11-04,Perplexity,Perplexity,AI Search,Education,Researcher,142901637,42104365,4.31,24.62,39.0,35.22,36590826
+2024-03-03,ChatGPT,OpenAI,Conversational AI,Education,Marketer,6416953,2550260,4.61,16.25,36.47,26.2,2384264
+2025-12-03,Notion AI,Notion,Productivity AI,Technology,Marketer,68475441,32026986,6.47,14.12,36.61,26.07,17597665
+2024-03-16,GitHub Copilot,Microsoft,Code Generation,Technology,Analyst,84659372,33266478,6.98,6.19,10.19,27.41,13075827
+2024-05-31,Character AI,Character AI,Conversational AI,Technology,Designer,41355877,13515690,2.15,24.43,23.24,30.69,13106038
+2025-10-01,DALL·E,OpenAI,Image Generation,Healthcare,Manager,5953692,1542987,6.36,15.54,47.95,27.56,2005972
+2025-12-30,Perplexity,Perplexity,AI Search,Finance,Marketer,94796264,31626684,3.05,24.15,10.53,39.92,27195858
+2025-06-27,Character AI,Character AI,Conversational AI,Finance,Marketer,73587632,20379627,2.01,5.88,30.51,27.15,5457283
+2025-09-11,Perplexity,Perplexity,AI Search,Education,Developer,29334476,13964042,5.84,18.17,55.97,34.61,7766638
+2025-11-01,Gemini,Google,Conversational AI,Healthcare,Manager,117118887,43302372,5.62,10.61,51.24,5.86,18405006
+2025-03-16,Midjourney,Midjourney,Image Generation,Education,Designer,35450573,17458363,6.74,6.45,67.31,23.29,5489449
+2024-12-13,Notion AI,Notion,Productivity AI,Education,Marketer,66684647,18930403,6.21,9.84,38.7,10.08,19907935
+2024-04-07,Notion AI,Notion,Productivity AI,Finance,Marketer,184763383,62558506,3.16,10.62,58.21,37.52,35435019
+2025-11-12,Runway,Runway,Video Generation,Finance,Analyst,138620762,35571207,4.92,21.84,42.94,12.67,8564574
+2025-12-04,Claude,Anthropic,Conversational AI,Education,Developer,121514194,43422395,5.24,7.46,63.32,22.61,25186539
+2024-03-28,Gemini,Google,Conversational AI,Technology,Marketer,105350985,52299347,4.77,17.74,41.58,21.21,13919889
+2025-01-16,Gemini,Google,Conversational AI,Marketing,Manager,176670350,73450749,4.6,7.86,56.52,14.5,39546491
+2025-08-23,ChatGPT,OpenAI,Conversational AI,Design,Manager,152206093,78324897,6.12,19.43,26.29,19.09,13083923
+2025-11-17,Runway,Runway,Video Generation,Technology,Marketer,11612208,4683653,2.23,10.52,52.42,7.19,3991911
+2025-11-12,Runway,Runway,Video Generation,Education,Researcher,21406440,7537447,6.7,6.65,65.85,33.94,2043789
+2024-10-21,ChatGPT,OpenAI,Conversational AI,Design,Analyst,15670216,7879197,3.57,20.78,63.51,20.18,5774162
+2024-04-16,Runway,Runway,Video Generation,Design,Manager,14955951,7940059,5.38,7.32,12.54,24.76,5616854
+2024-06-07,Midjourney,Midjourney,Image Generation,Healthcare,Marketer,141359640,65189005,2.02,8.34,52.78,28.32,54864026
+2024-04-20,Midjourney,Midjourney,Image Generation,Finance,Manager,52406955,15139331,5.38,23.88,26.14,21.64,14255682
+2024-04-27,Runway,Runway,Video Generation,Finance,Manager,186711760,66845636,6.78,15.01,35.96,21.02,22985889
+2025-03-15,Midjourney,Midjourney,Image Generation,Design,Manager,94252066,34019715,2.26,20.35,34.99,33.78,32764072
+2025-11-22,Character AI,Character AI,Conversational AI,Healthcare,Manager,110201167,39821024,6.35,19.61,48.86,32.87,34593034
+2025-09-15,ChatGPT,OpenAI,Conversational AI,Healthcare,Researcher,159355436,53956227,2.68,18.03,54.32,16.05,43932925
+2024-01-30,DALL·E,OpenAI,Image Generation,Marketing,Analyst,91461588,41583757,4.34,16.58,15.12,6.51,25920518
+2024-12-13,DALL·E,OpenAI,Image Generation,Finance,Developer,51426160,14576933,4.58,10.35,60.13,5.51,9394680
+2024-05-26,Claude,Anthropic,Conversational AI,Design,Researcher,111710807,56020691,5.55,23.98,11.89,30.77,18497630
+2024-03-12,Notion AI,Notion,Productivity AI,Marketing,Researcher,138426955,59321418,2.05,14.28,67.81,23.17,39747887
+2024-04-03,ChatGPT,OpenAI,Conversational AI,Healthcare,Manager,79813558,38485891,5.86,15.43,68.56,9.39,4464106
+2025-01-20,Midjourney,Midjourney,Image Generation,Education,Marketer,91578874,33405601,3.84,8.63,36.13,16.62,15534643
+2024-06-10,Runway,Runway,Video Generation,Finance,Analyst,82139897,26036623,5.21,16.41,44.09,28.21,19872410
+2025-08-04,Runway,Runway,Video Generation,Design,Developer,23275555,11733632,2.12,22.97,56.99,32.31,4894814
+2024-06-08,ChatGPT,OpenAI,Conversational AI,Marketing,Manager,103806997,30695556,6.5,19.2,66.24,26.12,22390163
+2025-11-21,ChatGPT,OpenAI,Conversational AI,Technology,Analyst,160949526,72667533,4.91,24.8,24.35,23.58,44717422
+2025-11-08,GitHub Copilot,Microsoft,Code Generation,Education,Marketer,89143434,48033201,2.38,12.31,23.52,11.85,8850252
+2025-03-28,Character AI,Character AI,Conversational AI,Education,Analyst,154011480,74602630,4.89,7.94,58.67,27.26,28624265
+2025-06-08,Midjourney,Midjourney,Image Generation,Technology,Analyst,81531658,26740059,3.73,23.35,27.43,21.45,29477721
+2024-04-23,Notion AI,Notion,Productivity AI,Finance,Researcher,91850024,41975453,5.45,23.61,39.84,13.06,6025117
+2025-05-13,Character AI,Character AI,Conversational AI,Design,Researcher,179556832,96490292,4.65,9.84,40.04,28.79,13769086
+2024-02-16,DALL·E,OpenAI,Image Generation,Marketing,Marketer,111102053,58728332,5.8,15.94,20.82,21.05,27365109
+2024-02-26,Character AI,Character AI,Conversational AI,Technology,Designer,39538588,15594019,6.49,18.49,18.22,39.82,9273041
+2024-08-04,DALL·E,OpenAI,Image Generation,Marketing,Analyst,77405854,24970597,6.8,8.94,67.09,39.82,23152321
+2024-12-01,DALL·E,OpenAI,Image Generation,Technology,Developer,192448409,78280683,3.1,14.18,65.16,11.16,24033912
+2025-03-16,GitHub Copilot,Microsoft,Code Generation,Marketing,Designer,60961553,33184625,2.95,20.85,64.47,38.03,23534052
+2025-06-29,Notion AI,Notion,Productivity AI,Healthcare,Designer,97168436,52069556,6.84,12.86,61.25,32.06,15401194
+2025-07-26,Perplexity,Perplexity,AI Search,Healthcare,Analyst,196297117,86799553,5.33,8.25,43.91,32.01,44090979
+2025-02-10,Gemini,Google,Conversational AI,Healthcare,Developer,56982472,28526698,5.92,12.54,43.12,33.17,3767672
+2024-01-20,Notion AI,Notion,Productivity AI,Education,Developer,44384827,13464866,4.57,21.17,25.23,13.6,8476061
+2025-08-12,Runway,Runway,Video Generation,Education,Manager,89365163,40100847,2.59,10.78,33.87,37.18,35535096
+2025-12-27,Notion AI,Notion,Productivity AI,Healthcare,Marketer,197892575,79912202,4.41,17.71,15.44,6.14,13891272
+2024-04-27,DALL·E,OpenAI,Image Generation,Education,Developer,34486438,14592480,3.79,20.75,25.06,24.74,6052454
+2024-06-24,Runway,Runway,Video Generation,Design,Marketer,140854403,71016184,6.51,22.55,68.46,5.96,48444851
+2024-03-31,Runway,Runway,Video Generation,Education,Developer,12611432,3300146,2.18,8.5,62.01,14.89,4825899
+2025-03-22,Midjourney,Midjourney,Image Generation,Design,Marketer,87129604,40580436,4.82,13.55,29.58,34.39,8742150
+2024-03-21,Perplexity,Perplexity,AI Search,Education,Analyst,87009390,45342966,6.23,13.02,55.79,33.81,31420012
+2024-08-14,Runway,Runway,Video Generation,Finance,Designer,196150833,61082160,4.96,8.72,29.89,34.93,24023874
+2025-06-06,Gemini,Google,Conversational AI,Healthcare,Developer,42187064,15158076,3.48,22.59,37.6,8.33,14316659
+2025-06-06,Perplexity,Perplexity,AI Search,Marketing,Analyst,89572348,41922077,5.87,12.05,59.49,23.05,19003022
+2025-10-22,Runway,Runway,Video Generation,Marketing,Designer,144468023,48686989,6.66,12.84,42.8,23.62,37077845
+2024-05-29,Gemini,Google,Conversational AI,Finance,Designer,101680501,36468004,5.62,9.01,22.21,5.35,20653208
+2025-09-08,Claude,Anthropic,Conversational AI,Marketing,Researcher,38218943,9571634,5.65,24.34,23.46,28.21,11835019
+2024-06-30,Gemini,Google,Conversational AI,Healthcare,Marketer,159298308,76100096,5.05,22.92,59.08,13.85,23098812
+2025-07-31,GitHub Copilot,Microsoft,Code Generation,Design,Marketer,6531064,2359557,6.51,21.13,69.09,31.4,1225347
+2025-10-20,Character AI,Character AI,Conversational AI,Healthcare,Manager,125851092,37111024,3.9,13.29,55.23,5.72,18142300
+2025-10-04,Runway,Runway,Video Generation,Finance,Designer,80575549,34255230,6.76,5.85,25.92,26.05,12392194
+2024-03-10,GitHub Copilot,Microsoft,Code Generation,Education,Marketer,120638424,34862382,4.8,20.61,52.51,11.02,47090846
+2024-10-08,DALL·E,OpenAI,Image Generation,Design,Developer,53591742,26702187,5.49,19.29,37.7,37.23,15708189
+2025-06-03,Runway,Runway,Video Generation,Technology,Analyst,183159782,92521604,3.72,5.62,13.11,9.98,22837766
+2025-04-07,GitHub Copilot,Microsoft,Code Generation,Technology,Developer,177426579,96441572,6.28,19.02,53.62,24.67,67684998
+2024-10-20,Runway,Runway,Video Generation,Technology,Researcher,28698370,11328685,4.53,12.74,64.39,5.56,9291382
+2025-09-21,Gemini,Google,Conversational AI,Design,Manager,54039847,26439762,5.08,21.87,15.85,24.56,12179541
+2025-04-18,Notion AI,Notion,Productivity AI,Design,Manager,85286597,35302603,6.84,6.03,40.29,30.15,30014414
+2025-04-05,ChatGPT,OpenAI,Conversational AI,Design,Researcher,108136495,52986995,4.76,12.93,17.9,35.29,11359265
+2024-11-25,Midjourney,Midjourney,Image Generation,Design,Marketer,5125355,1727314,6.36,18.45,57.8,13.77,1377213
+2024-06-03,Perplexity,Perplexity,AI Search,Technology,Marketer,44711170,22588265,6.91,17.56,24.85,10.7,5160565
+2024-12-17,Gemini,Google,Conversational AI,Healthcare,Developer,90021707,30273383,3.53,12.06,47.28,16.69,27586672
+2025-10-23,Perplexity,Perplexity,AI Search,Marketing,Developer,131819149,56899924,3.24,12.12,15.04,16.67,37850462
+2025-12-25,Midjourney,Midjourney,Image Generation,Education,Marketer,46279354,12355462,3.87,23.89,48.5,28.5,12555531
+2025-06-19,Perplexity,Perplexity,AI Search,Design,Designer,54358349,26325681,5.93,17.02,69.42,16.38,20626023
+2025-01-16,Runway,Runway,Video Generation,Finance,Marketer,175643816,95569666,2.34,15.37,20.76,38.97,15747561
+2024-12-12,Notion AI,Notion,Productivity AI,Healthcare,Manager,127840381,53264519,2.95,16.64,22.27,23.19,9704973
+2025-10-08,ChatGPT,OpenAI,Conversational AI,Healthcare,Analyst,189609154,59082189,4.42,10.37,27.25,27.99,73755698
+2024-12-03,Gemini,Google,Conversational AI,Technology,Manager,181682922,77870735,2.86,23.51,14.1,20.06,53329227
+2024-10-17,Notion AI,Notion,Productivity AI,Finance,Researcher,93142226,40711967,5.24,10.35,10.91,38.78,12836169
+2024-06-02,Character AI,Character AI,Conversational AI,Finance,Developer,61635464,28474903,5.05,11.26,26.27,25.92,21765545
+2025-11-10,Character AI,Character AI,Conversational AI,Marketing,Analyst,44658560,12733040,4.25,17.25,22.79,37.87,2337372
+2025-11-02,DALL·E,OpenAI,Image Generation,Healthcare,Researcher,100782135,42960981,5.51,18.6,34.49,5.54,25601093
+2024-05-12,Notion AI,Notion,Productivity AI,Design,Researcher,18321008,7559193,6.7,9.41,53.54,26.6,5657396
+2024-11-13,Gemini,Google,Conversational AI,Design,Marketer,121685061,66087410,2.51,5.17,36.01,8.24,37957771
+2024-05-10,Runway,Runway,Video Generation,Healthcare,Researcher,174860222,86058646,6.31,21.35,40.76,20.34,69715336
+2024-04-05,Perplexity,Perplexity,AI Search,Healthcare,Researcher,183979675,79844880,5.19,9.84,52.84,8.2,22030575
+2025-06-04,Notion AI,Notion,Productivity AI,Finance,Developer,15608790,4136416,6.56,5.59,31.36,5.55,1201889
+2024-11-12,Runway,Runway,Video Generation,Marketing,Designer,160341601,43093070,4.29,19.65,46.4,28.55,12571136
+2025-05-12,Runway,Runway,Video Generation,Marketing,Designer,65089647,22775548,6.42,12.67,39.61,14.92,21178174
+2024-06-07,Claude,Anthropic,Conversational AI,Technology,Analyst,101414082,44118683,5.71,19.76,41.29,7.4,18243331
+2025-06-03,Gemini,Google,Conversational AI,Design,Researcher,85390652,36319605,4.69,10.38,32.11,36.34,24187932
+2024-02-08,Perplexity,Perplexity,AI Search,Healthcare,Analyst,165576055,80505065,4.06,22.47,48.28,34.18,37221682
+2024-05-14,Character AI,Character AI,Conversational AI,Design,Marketer,155433393,69136259,6.68,6.28,59.48,15.23,31921637
+2024-06-15,Claude,Anthropic,Conversational AI,Marketing,Researcher,99117048,30758955,4.95,13.15,38.17,5.99,12241973
+2024-06-18,Character AI,Character AI,Conversational AI,Healthcare,Marketer,138307520,66295250,4.05,18.1,25.61,10.58,14682991
+2025-02-24,ChatGPT,OpenAI,Conversational AI,Finance,Researcher,39325124,19110308,6.71,19.94,53.23,33.93,8107677
+2025-03-30,Midjourney,Midjourney,Image Generation,Design,Analyst,173308804,43741291,6.62,13.87,43.2,13.92,53705935
+2024-08-27,GitHub Copilot,Microsoft,Code Generation,Design,Designer,65712825,32762224,5.95,11.16,64.83,38.35,10800552
+2025-04-25,DALL·E,OpenAI,Image Generation,Marketing,Analyst,185066281,67004367,3.36,9.64,29.12,36.62,14282355
+2025-03-27,Character AI,Character AI,Conversational AI,Education,Analyst,75314092,30196412,2.97,22.18,50.62,34.33,26402672
+2025-05-29,Notion AI,Notion,Productivity AI,Design,Marketer,174720221,66701747,5.05,8.21,50.42,11.27,51172470
+2024-07-23,Claude,Anthropic,Conversational AI,Design,Designer,185810222,73731899,4.15,19.81,61.78,23.62,60630111
+2024-02-23,DALL·E,OpenAI,Image Generation,Healthcare,Marketer,161177045,66471167,3.73,13.28,53.94,35.86,14912646
+2025-07-21,Runway,Runway,Video Generation,Technology,Researcher,46400302,13066494,3.11,15.38,46.47,13.59,3257591
+2024-05-07,Perplexity,Perplexity,AI Search,Finance,Developer,73860661,24394716,3.68,19.99,44.31,39.52,14414464
+2024-10-06,Claude,Anthropic,Conversational AI,Education,Manager,21600352,8179692,4.7,18.93,52.13,11.01,4860931
+2025-03-23,Claude,Anthropic,Conversational AI,Technology,Designer,163733810,67786710,4.88,5.44,66.71,29.38,36593902
+2024-12-23,GitHub Copilot,Microsoft,Code Generation,Technology,Marketer,111113948,42415379,6.9,15.25,16.86,31.77,31957949
+2025-02-09,ChatGPT,OpenAI,Conversational AI,Design,Analyst,103727225,41733769,4.1,5.36,57.57,7.42,22403966
+2025-01-30,Midjourney,Midjourney,Image Generation,Technology,Analyst,50611548,22194577,5.44,10.07,10.6,30.32,12019220
+2024-01-29,Midjourney,Midjourney,Image Generation,Finance,Developer,106437248,41459072,6.37,9.07,17.64,14.99,25124734
+2024-05-29,Runway,Runway,Video Generation,Marketing,Developer,50362588,15362234,6.27,22.65,37.98,7.65,9354303
+2025-04-28,DALL·E,OpenAI,Image Generation,Healthcare,Designer,71607761,37274145,3.02,6.34,62.64,18.63,17158389
+2025-04-04,GitHub Copilot,Microsoft,Code Generation,Design,Developer,136279139,68736249,4.73,24.63,37.03,22.97,53997367
+2024-01-20,Gemini,Google,Conversational AI,Finance,Designer,194186579,106638473,4.8,11.42,23.21,17.27,35028665
+2025-07-15,Claude,Anthropic,Conversational AI,Healthcare,Manager,31687546,14639338,3.87,12.39,12.72,17.25,11890781
+2025-03-09,Perplexity,Perplexity,AI Search,Technology,Analyst,23152861,7300102,5.31,14.68,10.32,33.16,7420106
+2024-11-04,Midjourney,Midjourney,Image Generation,Technology,Developer,22022360,9344187,4.13,15.96,41.26,17.26,6322965
+2025-03-05,Midjourney,Midjourney,Image Generation,Healthcare,Manager,41515315,12126513,5.36,17.41,54.54,10.95,4908825
+2024-03-05,GitHub Copilot,Microsoft,Code Generation,Technology,Marketer,71183387,26140429,2.79,10.16,46.32,20.16,22850289

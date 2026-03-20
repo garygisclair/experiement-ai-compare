@@ -1,0 +1,10 @@
+.container {  }
+.title { font-size: 11px; color: var(--color-gray-700); margin-bottom: 4px; margin-top: 0; font-family: var(--font-roboto); }
+:global(.dark) .title { color: var(--color-gray-300); }
+.subtitle { margin-bottom: 16px; margin-top: 0; font-size: 11px; color: var(--color-gray-400); font-family: var(--font-roboto); }
+.tooltip { background: #fff; border: 1px solid #d1d5db; padding: 8px; font-size: 11px; font-family: var(--font-roboto); }
+.tooltipName { font-weight: 500; color: #111827; margin: 0 0 2px; }
+.tooltipRow { color: #4b5563; margin: 0; }
+:global(.dark) .tooltip { background: #1f2937; border-color: #374151; }
+:global(.dark) .tooltipName { color: #f3f4f6; }
+:global(.dark) .tooltipRow { color: #9ca3af; }

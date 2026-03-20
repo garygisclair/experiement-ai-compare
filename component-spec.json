@@ -1,0 +1,631 @@
+{
+  "meta": {
+    "generatedAt": "2026-03-13T00:00:00.000Z",
+    "sourceDirectory": "C:\\Users\\gary\\Documents\\GitHub\\experiement-ai-compare",
+    "detectedMethodology": "css-modules",
+    "secondaryMethodologies": ["plain-css-tokens"],
+    "confidence": "high",
+    "tokenCount": 38,
+    "componentCount": 11,
+    "skippedComponents": 2,
+    "notes": [
+      "Skipped: main.tsx — no TypeScript props interface, no associated CSS file (entry point only).",
+      "Skipped: DarkModeContext.tsx — no TypeScript props, no CSS file (React context provider, not a visual component).",
+      "Styling architecture: global design tokens defined in src/styles/variables.css as CSS custom properties; component-level styles use CSS Modules (.module.css) that reference those tokens via var().",
+      "@emotion and styled-components are transitive dependencies of MUI — they are NOT used directly in component files. Actual styling is CSS Modules + plain-css-tokens.",
+      "Dark mode implemented via .dark class on <html> using :global(.dark) selectors in each CSS Module.",
+      "Unresolved inline colors found in source files (chart prop values and hardcoded axis styles, not in token system): #1e3a8a (AdoptionTrendChart.tsx, CategoryStackedChart.tsx), #2563eb (AdoptionTrendChart.tsx, CategoryStackedChart.tsx), #3b82f6 (AdoptionTrendChart.tsx, CategoryStackedChart.tsx, EngagementScatterChart.tsx, AnalyticalTable.tsx), #60a5fa (AdoptionTrendChart.tsx, CategoryStackedChart.tsx), #93c5fd (AdoptionTrendChart.tsx, CategoryStackedChart.tsx), #bfdbfe (AdoptionTrendChart.tsx, CategoryStackedChart.tsx), #0c4a6e (AdoptionTrendChart.tsx, CategoryStackedChart.tsx), #075985 (AdoptionTrendChart.tsx, CategoryStackedChart.tsx), #0ea5e9 (AdoptionTrendChart.tsx, CategoryStackedChart.tsx, SankeyDiagram.tsx), #7dd3fc (AdoptionTrendChart.tsx, CategoryStackedChart.tsx), #6366f1 (SankeyDiagram.tsx), #10b981 (SankeyDiagram.tsx), #8b5cf6 (SankeyDiagram.tsx), #14b8a6 (SankeyDiagram.tsx), #94a3b8 (SankeyDiagram.tsx), #818cf8 (SankeyDiagram.tsx), #6b7280 (SankeyDiagram.tsx), #dbeafe (IndustryHeatmap.tsx), #1d4ed8 (IndustryHeatmap.tsx), #1976d2 (App.tsx), #9ca3af (multiple chart files — axis tick fill), #e5e7eb (multiple chart files — axis line stroke), #d1d5db (multiple chart files — tooltip border), #111827 (multiple chart files — tooltip text), #1f2937 (multiple chart files — dark tooltip bg), #374151 (multiple chart files — dark tooltip border), #f3f4f6 (multiple chart files — dark tooltip text), #4b5563 (multiple files — dark hover states). Consider adding these to the token system in variables.css."
+    ]
+  },
+  "tokens": {
+    "color": {
+      "color-primary": { "value": "#1976d2", "type": "color" },
+      "color-primary-dark": { "value": "#1565c0", "type": "color" },
+      "color-gray-25": { "value": "#fafafa", "type": "color" },
+      "color-gray-50": { "value": "#f9fafb", "type": "color" },
+      "color-gray-100": { "value": "#f3f4f6", "type": "color" },
+      "color-gray-200": { "value": "#e5e7eb", "type": "color" },
+      "color-gray-300": { "value": "#d1d5db", "type": "color" },
+      "color-gray-400": { "value": "#9ca3af", "type": "color" },
+      "color-gray-500": { "value": "#6b7280", "type": "color" },
+      "color-gray-600": { "value": "#4b5563", "type": "color" },
+      "color-gray-700": { "value": "#374151", "type": "color" },
+      "color-gray-800": { "value": "#1f2937", "type": "color" },
+      "color-gray-900": { "value": "#111827", "type": "color" },
+      "color-blue-100": { "value": "#dbeafe", "type": "color" },
+      "color-blue-400": { "value": "#60a5fa", "type": "color" },
+      "color-blue-500": { "value": "#3b82f6", "type": "color" },
+      "color-blue-600": { "value": "#2563eb", "type": "color" },
+      "color-blue-700": { "value": "#1d4ed8", "type": "color" },
+      "color-green-600": { "value": "#16a34a", "type": "color" },
+      "color-green-700": { "value": "#15803d", "type": "color" },
+      "color-orange-600": { "value": "#ea580c", "type": "color" },
+      "bg-main": { "value": "#f9fafb", "type": "color" },
+      "sidebar-bg": { "value": "#ffffff", "type": "color" },
+      "text-heading": { "value": "#111827", "type": "color" },
+      "text-body": { "value": "#374151", "type": "color" },
+      "text-muted": { "value": "#9ca3af", "type": "color" },
+      "text-subdued": { "value": "#6b7280", "type": "color" },
+      "border-color": { "value": "#e5e7eb", "type": "color" },
+      "table-header-bg": { "value": "#f9fafb", "type": "color" },
+      "table-row-even": { "value": "#ffffff", "type": "color" },
+      "table-row-odd": { "value": "#f9fafb", "type": "color" },
+      "table-row-alt": { "value": "#f9fafb", "type": "color" },
+      "table-hover": { "value": "#f3f4f6", "type": "color" }
+    },
+    "dimension": {
+      "sidebar-width": { "value": "200px", "type": "dimension" },
+      "text-xs": { "value": "11px", "type": "dimension" },
+      "text-sm": { "value": "12px", "type": "dimension" }
+    },
+    "typography": {
+      "font-roboto": { "value": "'Roboto', sans-serif", "type": "typography" },
+      "text-xs-size": { "value": "11px", "type": "typography" },
+      "text-sm-size": { "value": "12px", "type": "typography" }
+    },
+    "shadow": {}
+  },
+  "components": [
+    {
+      "name": "App",
+      "sourceFile": "src/app/App.tsx",
+      "variants": {
+        "darkMode": ["true", "false"]
+      },
+      "instances": [
+        {
+          "variantProps": { "darkMode": "false" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.bg-main}",
+            "labelColor": "{color.text-heading}"
+          }
+        },
+        {
+          "variantProps": { "darkMode": "true" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.bg-main}",
+            "labelColor": "{color.text-heading}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "FilterBar",
+      "sourceFile": "src/app/components/FilterBar.tsx",
+      "variants": {},
+      "instances": [
+        {
+          "variantProps": {},
+          "visual": {
+            "_confidence": "high",
+            "gap": "28px",
+            "paddingH": "16px",
+            "paddingV": "16px"
+          }
+        }
+      ]
+    },
+    {
+      "name": "FilterBar — Apply Button",
+      "sourceFile": "src/app/components/FilterBar.tsx",
+      "variants": {},
+      "instances": [
+        {
+          "variantProps": {},
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.color-primary}",
+            "labelColor": "#ffffff",
+            "borderRadius": "4px",
+            "paddingH": "22px",
+            "paddingV": "8px",
+            "fontSize": "15px",
+            "fontWeight": "500",
+            "shadow": "0px 1px 5px 0px rgba(0,0,0,0.12), 0px 2px 2px 0px rgba(0,0,0,0.14), 0px 3px 1px -2px rgba(0,0,0,0.20)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "TopToolsChart",
+      "sourceFile": "src/app/components/TopToolsChart.tsx",
+      "variants": {
+        "selectedMonthIndex": ["null", "number"]
+      },
+      "instances": [
+        {
+          "variantProps": { "selectedMonthIndex": "null" },
+          "visual": {
+            "_confidence": "high",
+            "labelColor": "{color.color-gray-700}",
+            "fontSize": "11px"
+          }
+        }
+      ]
+    },
+    {
+      "name": "TopToolsChart — Bar",
+      "sourceFile": "src/app/components/TopToolsChart.tsx",
+      "variants": {
+        "darkMode": ["true", "false"]
+      },
+      "instances": [
+        {
+          "variantProps": { "darkMode": "false" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.color-blue-500}",
+            "height": "8px"
+          }
+        },
+        {
+          "variantProps": { "darkMode": "true" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.color-blue-600}",
+            "height": "8px"
+          }
+        }
+      ]
+    },
+    {
+      "name": "TopToolsChart — Table Row",
+      "sourceFile": "src/app/components/TopToolsChart.tsx",
+      "variants": {
+        "rowVariant": ["even", "odd"]
+      },
+      "instances": [
+        {
+          "variantProps": { "rowVariant": "even" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.table-row-even}",
+            "labelColor": "{color.text-heading}",
+            "paddingH": "16px",
+            "paddingV": "8px",
+            "fontSize": "11px"
+          }
+        },
+        {
+          "variantProps": { "rowVariant": "odd" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.table-row-odd}",
+            "labelColor": "{color.text-heading}",
+            "paddingH": "16px",
+            "paddingV": "8px",
+            "fontSize": "11px"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AdoptionTrendChart",
+      "sourceFile": "src/app/components/AdoptionTrendChart.tsx",
+      "variants": {
+        "selectedMonthIndex": ["null", "number"],
+        "darkMode": ["true", "false"]
+      },
+      "instances": [
+        {
+          "variantProps": { "darkMode": "false" },
+          "visual": {
+            "_confidence": "medium",
+            "labelColor": "{color.color-gray-700}",
+            "fontSize": "11px"
+          }
+        },
+        {
+          "variantProps": { "darkMode": "true" },
+          "visual": {
+            "_confidence": "medium",
+            "labelColor": "{color.color-gray-300}",
+            "fontSize": "11px"
+          }
+        }
+      ]
+    },
+    {
+      "name": "EngagementScatterChart",
+      "sourceFile": "src/app/components/EngagementScatterChart.tsx",
+      "variants": {
+        "selectedMonthIndex": ["null", "number"]
+      },
+      "instances": [
+        {
+          "variantProps": { "selectedMonthIndex": "null" },
+          "visual": {
+            "_confidence": "medium",
+            "labelColor": "{color.color-gray-700}",
+            "fontSize": "11px"
+          }
+        }
+      ]
+    },
+    {
+      "name": "EngagementScatterChart — Tooltip",
+      "sourceFile": "src/app/components/EngagementScatterChart.tsx",
+      "variants": {
+        "darkMode": ["true", "false"]
+      },
+      "instances": [
+        {
+          "variantProps": { "darkMode": "false" },
+          "visual": {
+            "_confidence": "low",
+            "fill": "#ffffff",
+            "border": "1px solid #d1d5db",
+            "paddingH": "8px",
+            "paddingV": "8px",
+            "fontSize": "11px",
+            "labelColor": "#111827"
+          }
+        },
+        {
+          "variantProps": { "darkMode": "true" },
+          "visual": {
+            "_confidence": "low",
+            "fill": "#1f2937",
+            "border": "1px solid #374151",
+            "paddingH": "8px",
+            "paddingV": "8px",
+            "fontSize": "11px",
+            "labelColor": "#f3f4f6"
+          }
+        }
+      ]
+    },
+    {
+      "name": "BulletChart",
+      "sourceFile": "src/app/components/BulletChart.tsx",
+      "variants": {
+        "selectedMonthIndex": ["null", "number"],
+        "darkMode": ["true", "false"]
+      },
+      "instances": [
+        {
+          "variantProps": { "darkMode": "false" },
+          "visual": {
+            "_confidence": "high",
+            "labelColor": "{color.color-gray-700}",
+            "fontSize": "11px"
+          }
+        },
+        {
+          "variantProps": { "darkMode": "true" },
+          "visual": {
+            "_confidence": "high",
+            "labelColor": "{color.color-gray-300}",
+            "fontSize": "11px"
+          }
+        }
+      ]
+    },
+    {
+      "name": "BulletChart — Value Bar",
+      "sourceFile": "src/app/components/BulletChart.tsx",
+      "variants": {
+        "darkMode": ["true", "false"]
+      },
+      "instances": [
+        {
+          "variantProps": { "darkMode": "false" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.color-blue-500}",
+            "height": "24px",
+            "paddingV": "4px"
+          }
+        },
+        {
+          "variantProps": { "darkMode": "true" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.color-blue-600}",
+            "height": "24px",
+            "paddingV": "4px"
+          }
+        }
+      ]
+    },
+    {
+      "name": "BulletChart — Range Background",
+      "sourceFile": "src/app/components/BulletChart.tsx",
+      "variants": {
+        "rangeZone": ["low", "mid", "high"],
+        "darkMode": ["true", "false"]
+      },
+      "instances": [
+        {
+          "variantProps": { "rangeZone": "low", "darkMode": "false" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.color-gray-100}",
+            "height": "32px"
+          }
+        },
+        {
+          "variantProps": { "rangeZone": "mid", "darkMode": "false" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.color-gray-200}",
+            "height": "32px"
+          }
+        },
+        {
+          "variantProps": { "rangeZone": "high", "darkMode": "false" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.color-gray-300}",
+            "height": "32px"
+          }
+        },
+        {
+          "variantProps": { "rangeZone": "low", "darkMode": "true" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.color-gray-700}",
+            "height": "32px"
+          }
+        },
+        {
+          "variantProps": { "rangeZone": "mid", "darkMode": "true" },
+          "visual": {
+            "_confidence": "low",
+            "fill": "#4b5563",
+            "height": "32px"
+          }
+        },
+        {
+          "variantProps": { "rangeZone": "high", "darkMode": "true" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.color-gray-500}",
+            "height": "32px"
+          }
+        }
+      ]
+    },
+    {
+      "name": "CategoryStackedChart",
+      "sourceFile": "src/app/components/CategoryStackedChart.tsx",
+      "variants": {
+        "selectedMonthIndex": ["null", "number"],
+        "darkMode": ["true", "false"]
+      },
+      "instances": [
+        {
+          "variantProps": { "darkMode": "false" },
+          "visual": {
+            "_confidence": "medium",
+            "labelColor": "{color.color-gray-700}",
+            "fontSize": "11px"
+          }
+        },
+        {
+          "variantProps": { "darkMode": "true" },
+          "visual": {
+            "_confidence": "medium",
+            "labelColor": "{color.color-gray-300}",
+            "fontSize": "11px"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AnalyticalTable",
+      "sourceFile": "src/app/components/AnalyticalTable.tsx",
+      "variants": {
+        "selectedMonthIndex": ["null", "number"]
+      },
+      "instances": [
+        {
+          "variantProps": { "selectedMonthIndex": "null" },
+          "visual": {
+            "_confidence": "high",
+            "fontSize": "11px",
+            "labelColor": "{color.color-gray-700}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AnalyticalTable — Row",
+      "sourceFile": "src/app/components/AnalyticalTable.tsx",
+      "variants": {
+        "rowVariant": ["even", "odd"]
+      },
+      "instances": [
+        {
+          "variantProps": { "rowVariant": "even" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.table-row-even}",
+            "labelColor": "{color.text-heading}",
+            "paddingH": "16px",
+            "paddingV": "8px"
+          }
+        },
+        {
+          "variantProps": { "rowVariant": "odd" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.table-row-odd}",
+            "labelColor": "{color.text-heading}",
+            "paddingH": "16px",
+            "paddingV": "8px"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AnalyticalTable — Growth Badge",
+      "sourceFile": "src/app/components/AnalyticalTable.tsx",
+      "variants": {
+        "growthLevel": ["high", "mid", "normal", "low"]
+      },
+      "instances": [
+        {
+          "variantProps": { "growthLevel": "high" },
+          "visual": {
+            "_confidence": "high",
+            "labelColor": "{color.color-green-700}"
+          }
+        },
+        {
+          "variantProps": { "growthLevel": "mid" },
+          "visual": {
+            "_confidence": "high",
+            "labelColor": "{color.color-green-600}"
+          }
+        },
+        {
+          "variantProps": { "growthLevel": "normal" },
+          "visual": {
+            "_confidence": "high",
+            "labelColor": "{color.color-gray-700}"
+          }
+        },
+        {
+          "variantProps": { "growthLevel": "low" },
+          "visual": {
+            "_confidence": "high",
+            "labelColor": "{color.color-orange-600}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "IndustryHeatmap",
+      "sourceFile": "src/app/components/IndustryHeatmap.tsx",
+      "variants": {
+        "selectedMonthIndex": ["null", "number"]
+      },
+      "instances": [
+        {
+          "variantProps": { "selectedMonthIndex": "null" },
+          "visual": {
+            "_confidence": "high",
+            "fontSize": "11px",
+            "labelColor": "{color.color-gray-700}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "IndustryHeatmap — Cell",
+      "sourceFile": "src/app/components/IndustryHeatmap.tsx",
+      "variants": {
+        "heatLevel": ["0", "1", "2", "3", "4", "5", "6"]
+      },
+      "instances": [
+        {
+          "variantProps": { "heatLevel": "0" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.color-gray-50}",
+            "labelColor": "{color.color-gray-400}",
+            "paddingH": "12px",
+            "paddingV": "12px"
+          }
+        },
+        {
+          "variantProps": { "heatLevel": "1" },
+          "visual": {
+            "_confidence": "medium",
+            "fill": "#dbeafe",
+            "labelColor": "{color.color-gray-700}",
+            "paddingH": "12px",
+            "paddingV": "12px"
+          }
+        },
+        {
+          "variantProps": { "heatLevel": "2" },
+          "visual": {
+            "_confidence": "medium",
+            "fill": "#bfdbfe",
+            "labelColor": "{color.color-gray-700}",
+            "paddingH": "12px",
+            "paddingV": "12px"
+          }
+        },
+        {
+          "variantProps": { "heatLevel": "3" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.color-blue-400}",
+            "labelColor": "{color.color-gray-700}",
+            "paddingH": "12px",
+            "paddingV": "12px"
+          }
+        },
+        {
+          "variantProps": { "heatLevel": "4" },
+          "visual": {
+            "_confidence": "medium",
+            "fill": "#3b82f6",
+            "labelColor": "#ffffff",
+            "paddingH": "12px",
+            "paddingV": "12px"
+          }
+        },
+        {
+          "variantProps": { "heatLevel": "5" },
+          "visual": {
+            "_confidence": "medium",
+            "fill": "#2563eb",
+            "labelColor": "#ffffff",
+            "paddingH": "12px",
+            "paddingV": "12px"
+          }
+        },
+        {
+          "variantProps": { "heatLevel": "6" },
+          "visual": {
+            "_confidence": "high",
+            "fill": "{color.color-blue-700}",
+            "labelColor": "#ffffff",
+            "paddingH": "12px",
+            "paddingV": "12px"
+          }
+        }
+      ]
+    },
+    {
+      "name": "SankeyDiagram",
+      "sourceFile": "src/app/components/SankeyDiagram.tsx",
+      "variants": {
+        "selectedMonthIndex": ["null", "number"]
+      },
+      "instances": [
+        {
+          "variantProps": { "selectedMonthIndex": "null" },
+          "visual": {
+            "_confidence": "low",
+            "labelColor": "{color.color-gray-700}",
+            "fontSize": "7px"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sparkline",
+      "sourceFile": "src/app/components/Sparkline.tsx",
+      "variants": {
+        "color": ["string"]
+      },
+      "instances": [
+        {
+          "variantProps": { "color": "#3b82f6" },
+          "visual": {
+            "_confidence": "low",
+            "width": "60px",
+            "height": "20px"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+.container {  }
+.title { font-size: 11px; color: var(--color-gray-700); margin-bottom: 4px; margin-top: 0; font-family: var(--font-roboto); }
+:global(.dark) .title { color: var(--color-gray-300); }
+.subtitle { margin-bottom: 16px; margin-top: 0; font-size: 11px; color: var(--color-gray-400); font-family: var(--font-roboto); }
+.rows { display: flex; flex-direction: column; gap: 16px; }
+.row { display: flex; align-items: center; gap: 16px; }
+.toolLabel { width: 160px; font-size: 11px; color: var(--color-gray-700); text-align: right; font-family: var(--font-roboto); display: flex; align-items: center; justify-content: flex-end; gap: 8px; }
+:global(.dark) .toolLabel { color: var(--color-gray-300); }
+.toolPct { color: var(--color-gray-500); }
+:global(.dark) .toolPct { color: var(--color-gray-400); }
+.barWrapper { flex: 1; position: relative; height: 32px; }
+.rangeBg { position: absolute; inset: 0; display: flex; }
+.rangeLow { height: 100%; background: var(--color-gray-100); width: 33.33%; }
+.rangeMid { height: 100%; background: var(--color-gray-200); width: 33.33%; }
+.rangeHigh { height: 100%; background: var(--color-gray-300); width: 33.34%; }
+:global(.dark) .rangeLow { background: var(--color-gray-700); }
+:global(.dark) .rangeMid { background: #4b5563; }
+:global(.dark) .rangeHigh { background: var(--color-gray-500); }
+.valueBar { position: absolute; top: 4px; bottom: 4px; background: var(--color-blue-500); }
+:global(.dark) .valueBar { background: var(--color-blue-600); }
+.targetLine { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--color-gray-800); }
+:global(.dark) .targetLine { background: var(--color-gray-300); }
+.legend { margin-top: 16px; display: flex; align-items: center; justify-content: center; gap: 16px; font-size: 11px; color: var(--color-gray-500); font-family: var(--font-roboto); }
+:global(.dark) .legend { color: var(--color-gray-400); }
+.legendItem { display: flex; align-items: center; gap: 8px; }
+.legendSwatch { width: 16px; height: 12px; background: var(--color-blue-500); }
+:global(.dark) .legendSwatch { background: var(--color-blue-600); }
+.legendRange { width: 16px; height: 12px; background: var(--color-gray-200); }
+:global(.dark) .legendRange { background: #4b5563; }
+.legendTarget { width: 2px; height: 12px; background: var(--color-gray-800); }
+:global(.dark) .legendTarget { background: var(--color-gray-300); }

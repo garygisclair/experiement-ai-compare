@@ -1,0 +1,30 @@
+.container {
+  
+}
+
+.title {
+  font-size: 11px;
+  color: var(--color-gray-700);
+  margin-bottom: 4px;
+  margin-top: 0;
+  font-family: var(--font-roboto);
+  position: relative;
+}
+
+:global(.dark) .title {
+  color: var(--color-gray-300);
+}
+
+.selectedBadge {
+  font-size: 11px;
+  color: var(--color-primary);
+  margin-left: 8px;
+}
+
+.subtitle {
+  margin-bottom: 16px;
+  margin-top: 0;
+  font-size: 11px;
+  color: var(--color-gray-400);
+  font-family: var(--font-roboto);
+}

@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+@import './variables.css';
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+svg, svg *, .recharts-wrapper, .recharts-surface {
+  outline: none !important;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-main);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* MUI dark mode overrides */
+.dark .MuiOutlinedInput-root {
+  color: #f3f4f6;
+}
+
+.dark .MuiOutlinedInput-notchedOutline {
+  border-color: #4b5563 !important;
+}
+
+.dark .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #9ca3af !important;
+}
+
+.dark .MuiInputLabel-root {
+  color: #9ca3af;
+}
+
+.dark .MuiSelect-icon {
+  color: #9ca3af;
+}
+
+.dark .MuiMenuItem-root {
+  background-color: #1f2937;
+  color: #f3f4f6;
+}
+
+.dark .MuiMenuItem-root:hover {
+  background-color: #374151;
+}
+
+.dark .MuiPaper-root {
+  background-color: #1f2937;
+  color: #f3f4f6;
+}
+
+.dark .MuiList-root {
+  background-color: #1f2937;
+}
+
+.dark .MuiCheckbox-root {
+  color: #9ca3af;
+}
+
+.dark .MuiCheckbox-root.Mui-checked {
+  color: #60a5fa;
+}

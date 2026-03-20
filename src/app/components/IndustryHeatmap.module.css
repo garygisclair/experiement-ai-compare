@@ -1,0 +1,24 @@
+.container {  }
+.title { font-size: 11px; color: var(--color-gray-700); margin-bottom: 4px; margin-top: 0; font-family: var(--font-roboto); }
+:global(.dark) .title { color: var(--color-gray-300); }
+.subtitle { margin-bottom: 16px; margin-top: 0; font-size: 11px; color: var(--color-gray-400); font-family: var(--font-roboto); }
+.tableWrapper { overflow-x: auto; }
+.table { width: 100%; font-size: 11px; font-family: var(--font-roboto); border-collapse: collapse; }
+.thIndustry { text-align: left; padding: 8px 12px; background: var(--table-header-bg); border: 1px solid var(--border-color); color: var(--color-gray-600); position: sticky; left: 0; z-index: 10; }
+:global(.dark) .thIndustry { color: var(--color-gray-400); }
+.thTool { padding: 8px 12px; background: var(--table-header-bg); border: 1px solid var(--border-color); color: var(--color-gray-600); text-align: center; min-width: 100px; }
+:global(.dark) .thTool { color: var(--color-gray-400); }
+.tdIndustry { padding: 8px 12px; background: var(--table-header-bg); border: 1px solid var(--border-color); color: var(--color-gray-700); position: sticky; left: 0; z-index: 10; }
+:global(.dark) .tdIndustry { color: var(--color-gray-300); }
+.tdCell { padding: 12px; border: 1px solid var(--border-color); text-align: center; }
+.heat0 { background: var(--color-gray-50); color: var(--color-gray-400); }
+.heat1 { background: #dbeafe; color: var(--color-gray-700); }
+.heat2 { background: #bfdbfe; color: var(--color-gray-700); }
+.heat3 { background: var(--color-blue-400); color: var(--color-gray-700); }
+.heat4 { background: #3b82f6; color: #fff; }
+.heat5 { background: #2563eb; color: #fff; }
+.heat6 { background: var(--color-blue-700); color: #fff; }
+.legend { margin-top: 16px; display: flex; align-items: center; gap: 8px; font-size: 11px; color: var(--color-gray-600); font-family: var(--font-roboto); }
+:global(.dark) .legend { color: var(--color-gray-400); }
+.legendItem { display: flex; align-items: center; gap: 4px; }
+.legendSwatch { width: 24px; height: 16px; border: 1px solid var(--border-color); }
